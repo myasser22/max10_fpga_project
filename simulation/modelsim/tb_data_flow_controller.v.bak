@@ -1,0 +1,91 @@
+ `timescale 1ns/1ns
+module tb_data_flow_controller;
+
+//variables declaration
+       reg [1:0] 	address_tb;
+       reg       	chipselect_tb;
+       reg       	clk_tb;           
+       reg       	read_tb;
+       reg       	reset_n_tb;
+	   reg			write_tb;
+	   reg 	[31:0]	writedata_tb;
+       wire [31:0]  readdata_tb; 
+	   wire [3:0]   data_out_tb;
+
+
+initial 
+begin
+
+//signals initial values
+    address_tb=2'b00;
+    chipselect_tb=1'b0;
+	clk_tb=1'b0;
+    read_tb=1'b0;           
+    reset_n_tb=1'b1;
+	write_tb = 1'b0;
+	writedata_tb=0;
+
+//test cases
+	#100 reset_n_tb=1'b0;
+	#200 reset_n_tb=1'b1;
+	
+	
+	#5 writedata_tb <= 32'haaaa_aaaa;
+	#5 chipselect_tb <= 1'b1;
+	#7 write_tb <=1'b1;
+	#20 writedata_tb<=32'h0000_0000;
+		chipselect_tb<=1'b0;
+		write_tb <=1'b0;
+		
+	#40 writedata_tb <= 32'hffff_ffff;
+	#10 address_tb <=2'b01;
+	#5 chipselect_tb <=1'b1;
+	#7 write_tb<=1'b1;
+	
+	#20 writedata_tb<=32'h0000_0000;
+		chipselect_tb<=1'b0;
+		write_tb <=1'b0;
+			
+	#40 writedata_tb <= 32'heeee_eeee
+	#10 address_tb <=2'b01;
+	#5 chipselect_tb <=1'b1;
+	#7 write_tb<=1'b1;
+	
+	#20 writedata_tb<=32'h0000_0000;
+		chipselect_tb<=1'b0;
+		write_tb <=1'b0;
+
+//read
+	#40 chipselect_tb <=1'b1;
+	#7 read_tb_tb <=1'b1;
+	
+	#20 writedata_tb<=32'h0000_0000;
+		chipselect_tb<=1'b0;
+		read_tb <=1'b0;
+
+end
+
+
+
+//clock generation
+parameter clock_period =10; //time unit is 1ns
+always # (clock_period/2) clk_tb =~clk_tb;
+
+//design instantiation
+data_flow_controller DUT(
+.address(address_tb)
+,.chipselect(chipselect_tb)
+,.read(read_tb)
+,.clk(clk_tb)          
+,.reset_n(reset_n_tb)
+,.write(write_tb)
+,.writedata(writedata_tb) 
+,.readdata(readdata_tb)
+,.data_out(data_out_tb)
+
+);
+
+
+
+
+ endmodule 

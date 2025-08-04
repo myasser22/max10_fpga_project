@@ -1,0 +1,155 @@
+m255
+K4
+z2
+!s99 nomlopt
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/simulation/modelsim
+T_opt
+!s110 1754254372
+V8<TYBS`J=lUDSnDT[;zaQ3
+04 23 4 work tb_data_flow_controller fast 0
+=1-c85b76de0737-688fcc24-1bc-21ce4
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+vdata_flow_controller
+Z2 !s110 1754254371
+!i10b 1
+!s100 6dlEORZ]JO1ED`<1TUebP2
+IVEk1BggOn8JOf6^NEO7K`2
+R0
+w1754252536
+8../../data_flow_controller.v
+F../../data_flow_controller.v
+!i122 1
+L0 1 149
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z5 !s108 1754254371.000000
+Z6 !s107 ../../transmit_data_machine.v|../../synch_fifo.v|../../load_fifo_machine.v|../../data_flow_controller.v|
+Z7 !s90 -reportprogress|300|../../data_flow_controller.v|../../load_fifo_machine.v|../../synch_fifo.v|../../transmit_data_machine.v|
+!i113 0
+Z8 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vload_fifo_machine
+R2
+!i10b 1
+!s100 GSVW>2bGNHF>odD=DbiG@0
+I@3`gJ_Bz9KL9=4[BG8D?I1
+R0
+w1753732001
+8../../load_fifo_machine.v
+F../../load_fifo_machine.v
+!i122 1
+L0 1 118
+R3
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 0
+R8
+R1
+vnios2_pre
+!s110 1754254366
+!i10b 1
+!s100 X8B2;iZj]H=gQz=703`k11
+I6Z7?_1OT9D@OQRc]FMdGG2
+R0
+w1754254328
+8nios2_pre.vo
+Fnios2_pre.vo
+!i122 0
+L0 31 59403
+R3
+R4
+r1
+!s85 0
+31
+!s108 1754254365.000000
+!s107 nios2_pre.vo|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+.|nios2_pre.vo|
+!i113 0
+o-vlog01compat -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+!s92 -vlog01compat -work work +incdir+. -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vsynch_fifo
+R2
+!i10b 1
+!s100 6mEai65b2=_lcYJKANJH70
+IcgW]2Qlm7cMfj8Lg_>JIV2
+R0
+w1754253657
+8../../synch_fifo.v
+F../../synch_fifo.v
+!i122 1
+L0 1 68
+R3
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 0
+R8
+R1
+vtb_data_flow_controller
+R2
+!i10b 1
+!s100 FZd3<:zVj1PU:UE<z4]0=3
+IRRk02J[h2gkdkUJh9e2D<0
+R0
+w1754155125
+8tb_data_flow_controller.v
+Ftb_data_flow_controller.v
+!i122 2
+L0 2 98
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 tb_data_flow_controller.v|
+!s90 -reportprogress|300|tb_data_flow_controller.v|
+!i113 0
+R8
+R1
+vtransmit_data_machine
+R2
+!i10b 1
+!s100 mJMg?bLNN2l@>8Z9FQTZF3
+IFb2`HSF]@_=YJIXeOEU0J3
+R0
+w1754254055
+8../../transmit_data_machine.v
+F../../transmit_data_machine.v
+!i122 1
+L0 1 72
+R3
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 0
+R8
+R1

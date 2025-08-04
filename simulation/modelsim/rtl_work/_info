@@ -1,0 +1,135 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/simulation/modelsim
+T_opt
+!s110 1754326327
+VGam?M>VWKR7kdEDR1Th701
+04 23 4 work tb_data_flow_controller fast 0
+=1-c85b76de0737-6890e537-132-1efa4
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+vdata_flow_controller
+Z3 !s110 1754326326
+!i10b 1
+!s100 >VOOC]Oh55n1HDaVE_=c72
+I@>b46Ude<b6^3^E]oAo[D3
+R1
+w1754326322
+8../../data_flow_controller.v
+F../../data_flow_controller.v
+!i122 8
+L0 1 150
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z6 !s108 1754326326.000000
+Z7 !s107 ../../transmit_data_machine.v|../../synch_fifo.v|../../load_fifo_machine.v|../../data_flow_controller.v|
+Z8 !s90 -reportprogress|300|../../data_flow_controller.v|../../load_fifo_machine.v|../../synch_fifo.v|../../transmit_data_machine.v|
+!i113 0
+Z9 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vload_fifo_machine
+R3
+!i10b 1
+!s100 GSVW>2bGNHF>odD=DbiG@0
+I@3`gJ_Bz9KL9=4[BG8D?I1
+R1
+w1753732001
+8../../load_fifo_machine.v
+F../../load_fifo_machine.v
+!i122 8
+L0 1 118
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R2
+vsynch_fifo
+R3
+!i10b 1
+!s100 6mEai65b2=_lcYJKANJH70
+IcgW]2Qlm7cMfj8Lg_>JIV2
+R1
+w1754253657
+8../../synch_fifo.v
+F../../synch_fifo.v
+!i122 8
+L0 1 68
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R2
+vtb_data_flow_controller
+R3
+!i10b 1
+!s100 1ZRAU5l8KGhY4O1I3_<jF1
+If<_DE@^Mi1UcoPHj[SREU1
+R1
+w1754326221
+8tb_data_flow_controller.v
+Ftb_data_flow_controller.v
+!i122 9
+L0 2 109
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 tb_data_flow_controller.v|
+!s90 -reportprogress|300|tb_data_flow_controller.v|
+!i113 0
+R9
+R2
+vtransmit_data_machine
+R3
+!i10b 1
+!s100 mJMg?bLNN2l@>8Z9FQTZF3
+IFb2`HSF]@_=YJIXeOEU0J3
+R1
+w1754254055
+8../../transmit_data_machine.v
+F../../transmit_data_machine.v
+!i122 8
+L0 1 72
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R2

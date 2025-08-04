@@ -1,0 +1,149 @@
+Flow report for nios2_pre
+Mon Aug 04 20:10:36 2025
+Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Standard Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Flow Summary
+  3. Flow Settings
+  4. Flow Non-Default Global Settings
+  5. Flow Elapsed Time
+  6. Flow OS Summary
+  7. Flow Log
+  8. Flow Messages
+  9. Flow Suppressed Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2018  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details.
+
+
+
++--------------------------------------------------------------------------------------+
+; Flow Summary                                                                         ;
++------------------------------------+-------------------------------------------------+
+; Flow Status                        ; Successful - Mon Aug 04 20:10:36 2025           ;
+; Quartus Prime Version              ; 18.1.0 Build 625 09/12/2018 SJ Standard Edition ;
+; Revision Name                      ; nios2_pre                                       ;
+; Top-level Entity Name              ; nios2_pre                                       ;
+; Family                             ; MAX 10                                          ;
+; Device                             ; 10M08SAE144C8GES                                ;
+; Timing Models                      ; Preliminary                                     ;
+; Total logic elements               ; 1,922 / 8,064 ( 24 % )                          ;
+;     Total combinational functions  ; 1,750 / 8,064 ( 22 % )                          ;
+;     Dedicated logic registers      ; 1,105 / 8,064 ( 14 % )                          ;
+; Total registers                    ; 1105                                            ;
+; Total pins                         ; 5 / 101 ( 5 % )                                 ;
+; Total virtual pins                 ; 0                                               ;
+; Total memory bits                  ; 302,336 / 387,072 ( 78 % )                      ;
+; Embedded Multiplier 9-bit elements ; 0 / 48 ( 0 % )                                  ;
+; Total PLLs                         ; 0 / 1 ( 0 % )                                   ;
+; UFM blocks                         ; 0 / 1 ( 0 % )                                   ;
+; ADC blocks                         ; 0 / 1 ( 0 % )                                   ;
++------------------------------------+-------------------------------------------------+
+
+
++-----------------------------------------+
+; Flow Settings                           ;
++-------------------+---------------------+
+; Option            ; Setting             ;
++-------------------+---------------------+
+; Start date & time ; 08/04/2025 20:08:33 ;
+; Main task         ; Compilation         ;
+; Revision Name     ; nios2_pre           ;
++-------------------+---------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------+
+; Flow Non-Default Global Settings                                                                                                                 ;
++-------------------------------------+-------------------------------------------------------------+---------------+-------------+----------------+
+; Assignment Name                     ; Value                                                       ; Default Value ; Entity Name ; Section Id     ;
++-------------------------------------+-------------------------------------------------------------+---------------+-------------+----------------+
+; COMPILER_SIGNATURE_ID               ; 220295161841463.175432731209256                             ; --            ; --          ; --             ;
+; EDA_OUTPUT_DATA_FORMAT              ; Verilog Hdl                                                 ; --            ; --          ; eda_simulation ;
+; EDA_SIMULATION_TOOL                 ; QuestaSim (Verilog)                                         ; <None>        ; --          ; --             ;
+; EDA_TIME_SCALE                      ; 1 ps                                                        ; --            ; --          ; eda_simulation ;
+; FLOW_ENABLE_POWER_ANALYZER          ; On                                                          ; Off           ; --          ; --             ;
+; MAX_CORE_JUNCTION_TEMP              ; 85                                                          ; --            ; --          ; --             ;
+; MIN_CORE_JUNCTION_TEMP              ; 0                                                           ; --            ; --          ; --             ;
+; MISC_FILE                           ; nios2_pre/synthesis/../nios2_pre.cmp                        ; --            ; --          ; --             ;
+; MISC_FILE                           ; nios2_pre/synthesis/../../nios2_pre.qsys                    ; --            ; --          ; --             ;
+; OUTPUT_IO_TIMING_FAR_END_VMEAS      ; Half Signal Swing                                           ; --            ; --          ; --             ;
+; OUTPUT_IO_TIMING_FAR_END_VMEAS      ; Half Signal Swing                                           ; --            ; --          ; --             ;
+; OUTPUT_IO_TIMING_NEAR_END_VMEAS     ; Half Vccio                                                  ; --            ; --          ; --             ;
+; OUTPUT_IO_TIMING_NEAR_END_VMEAS     ; Half Vccio                                                  ; --            ; --          ; --             ;
+; PARTITION_COLOR                     ; -- (Not supported for targeted family)                      ; --            ; --          ; Top            ;
+; PARTITION_FITTER_PRESERVATION_LEVEL ; -- (Not supported for targeted family)                      ; --            ; --          ; Top            ;
+; PARTITION_NETLIST_TYPE              ; -- (Not supported for targeted family)                      ; --            ; --          ; Top            ;
+; POWER_BOARD_THERMAL_MODEL           ; None (CONSERVATIVE)                                         ; --            ; --          ; --             ;
+; POWER_DEFAULT_INPUT_IO_TOGGLE_RATE  ; 12.5 %                                                      ; 12.5%         ; --          ; --             ;
+; POWER_PRESET_COOLING_SOLUTION       ; 23 MM HEAT SINK WITH 200 LFPM AIRFLOW                       ; --            ; --          ; --             ;
+; PROJECT_OUTPUT_DIRECTORY            ; output_files                                                ; --            ; --          ; --             ;
+; SLD_FILE                            ; nios2_pre/synthesis/nios2_pre.regmap                        ; --            ; --          ; --             ;
+; SLD_FILE                            ; nios2_pre/synthesis/nios2_pre.debuginfo                     ; --            ; --          ; --             ;
+; SLD_INFO                            ; QSYS_NAME nios2_pre HAS_SOPCINFO 1 GENERATION_ID 1754327104 ; --            ; --          ; --             ;
+; SOPCINFO_FILE                       ; nios2_pre/synthesis/../../nios2_pre.sopcinfo                ; --            ; --          ; --             ;
+; SYNTHESIS_ONLY_QIP                  ; On                                                          ; --            ; --          ; --             ;
+; VERILOG_CONSTANT_LOOP_LIMIT         ; 40000                                                       ; 5000          ; --          ; --             ;
++-------------------------------------+-------------------------------------------------------------+---------------+-------------+----------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------+
+; Flow Elapsed Time                                                                                                        ;
++----------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Module Name          ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
++----------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Analysis & Synthesis ; 00:01:01     ; 1.0                     ; 4879 MB             ; 00:01:23                           ;
+; Fitter               ; 00:00:27     ; 1.2                     ; 5344 MB             ; 00:00:22                           ;
+; Assembler            ; 00:00:03     ; 1.0                     ; 4680 MB             ; 00:00:02                           ;
+; Power Analyzer       ; 00:00:06     ; 1.4                     ; 4811 MB             ; 00:00:07                           ;
+; Timing Analyzer      ; 00:00:08     ; 1.4                     ; 4779 MB             ; 00:00:08                           ;
+; EDA Netlist Writer   ; 00:00:04     ; 1.0                     ; 4684 MB             ; 00:00:03                           ;
+; Total                ; 00:01:49     ; --                      ; --                  ; 00:02:05                           ;
++----------------------+--------------+-------------------------+---------------------+------------------------------------+
+
+
++------------------------------------------------------------------------------------+
+; Flow OS Summary                                                                    ;
++----------------------+------------------+------------+------------+----------------+
+; Module Name          ; Machine Hostname ; OS Name    ; OS Version ; Processor type ;
++----------------------+------------------+------------+------------+----------------+
+; Analysis & Synthesis ; DESKTOP-6D1LDID  ; Windows 10 ; 10.0       ; x86_64         ;
+; Fitter               ; DESKTOP-6D1LDID  ; Windows 10 ; 10.0       ; x86_64         ;
+; Assembler            ; DESKTOP-6D1LDID  ; Windows 10 ; 10.0       ; x86_64         ;
+; Power Analyzer       ; DESKTOP-6D1LDID  ; Windows 10 ; 10.0       ; x86_64         ;
+; Timing Analyzer      ; DESKTOP-6D1LDID  ; Windows 10 ; 10.0       ; x86_64         ;
+; EDA Netlist Writer   ; DESKTOP-6D1LDID  ; Windows 10 ; 10.0       ; x86_64         ;
++----------------------+------------------+------------+------------+----------------+
+
+
+------------
+; Flow Log ;
+------------
+quartus_map --read_settings_files=on --write_settings_files=off nios2_pre -c nios2_pre
+quartus_fit --read_settings_files=off --write_settings_files=off nios2_pre -c nios2_pre
+quartus_asm --read_settings_files=off --write_settings_files=off nios2_pre -c nios2_pre
+quartus_pow --read_settings_files=off --write_settings_files=off nios2_pre -c nios2_pre
+quartus_sta nios2_pre -c nios2_pre
+quartus_eda --read_settings_files=off --write_settings_files=off nios2_pre -c nios2_pre
+
+
+

@@ -1,0 +1,12 @@
+Power Analyzer Status : Successful - Mon Aug 04 20:10:22 2025
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Standard Edition
+Revision Name : nios2_pre
+Top-level Entity Name : nios2_pre
+Family : MAX 10
+Device : 10M08SAE144C8GES
+Power Models : Final
+Total Thermal Power Dissipation : 200.78 mW
+Core Dynamic Thermal Power Dissipation : 78.39 mW
+Core Static Thermal Power Dissipation : 110.85 mW
+I/O Thermal Power Dissipation : 11.54 mW
+Power Estimation Confidence : Low: user provided insufficient toggle rate data

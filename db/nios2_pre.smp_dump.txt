@@ -1,0 +1,15 @@
+
+State Machine - |nios2_pre|nios2_pre_NIOS_LEDs:nios_leds|nios2_pre_NIOS_LEDs_cpu:cpu|nios2_pre_NIOS_LEDs_cpu_nios2_oci:the_nios2_pre_NIOS_LEDs_cpu_nios2_oci|nios2_pre_NIOS_LEDs_cpu_debug_slave_wrapper:the_nios2_pre_NIOS_LEDs_cpu_debug_slave_wrapper|nios2_pre_NIOS_LEDs_cpu_debug_slave_tck:the_nios2_pre_NIOS_LEDs_cpu_debug_slave_tck|DRsize
+Name DRsize.101 DRsize.100 DRsize.011 DRsize.010 DRsize.001 DRsize.000 
+DRsize.000 0 0 0 0 0 0 
+DRsize.001 0 0 0 0 1 1 
+DRsize.010 0 0 0 1 0 1 
+DRsize.011 0 0 1 0 0 1 
+DRsize.100 0 1 0 0 0 1 
+DRsize.101 1 0 0 0 0 1 
+
+State Machine - |nios2_pre|data_flow_controller:leds_0|load_fifo_machine:I01load_fifo_machine|current_state
+Name current_state.IDLE current_state.LOAD_DONE current_state.SHIFT 
+current_state.IDLE 0 0 0 
+current_state.SHIFT 1 0 1 
+current_state.LOAD_DONE 1 1 0 

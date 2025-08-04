@@ -1,0 +1,98 @@
+ module transmit_data_machine #(parameter DATA_LENGHTH_COUNTER=65536,DATA_RATE_RANGE=2500 )
+ ( 
+  input  wire 								i_clk
+ ,input  wire 								i_rst_n
+ ,input  wire								i_en
+ ,input  wire	[DATA_LENGHTH_COUNTER-1:0]	i_Data_len
+ ,input  wire	[DATA_RATE_RANGE-1:0]		i_data_rate
+ ,input	 wire								i_fifo_empty
+ //,input  wire	[3:0]						i_data_in
+ ,output wire								o_fifo_re
+ //,output reg	[3:0]						o_data_out
+ ,output reg								o_tranmit_done
+ 
+);
+
+parameter  // synopsys enum states
+IDLE =  1'b0, 
+TRANSMIT = 1'b1;
+
+reg  current_state , next_state ;
+reg [$clog2(DATA_LENGHTH_COUNTER)-1:0] Data_len_counter;
+reg [$clog2(DATA_RATE_RANGE)-1:0] Data_rate_counter;
+reg trigger_data_len_counter;
+reg trigger_data_rate_counter;
+reg trigger_data_rate_counter_del ;
+
+
+//sequential Logic
+always @ (posedge i_clk or negedge i_rst_n)
+if (!i_rst_n)
+current_state <= IDLE;
+else
+current_state <= next_state;
+
+//next_state logic and output logic - combined so as to share state decode logic
+always @ (*)
+begin
+	 trigger_data_len_counter=0; o_tranmit_done=0;
+	case (current_state)
+	IDLE:begin
+		 trigger_data_len_counter=0; o_tranmit_done=0;
+		if (i_en) next_state=TRANSMIT;
+		else next_state =IDLE;
+		end
+	TRANSMIT:begin
+		trigger_data_len_counter=1'b1;
+		if ((Data_len_counter==i_Data_len)|| i_fifo_empty ) begin 
+			next_state=IDLE;
+			o_tranmit_done=1'b1;
+		end
+		else	
+		next_state=TRANSMIT;
+		end
+		
+	default :  next_state =IDLE; 
+	endcase
+	
+	
+end
+
+
+
+//data length counter 
+always @(posedge i_clk or negedge i_rst_n) begin
+    if (!i_rst_n)
+        Data_len_counter <= 0;
+    else if (trigger_data_len_counter && (Data_len_counter!=i_Data_len)&&(Data_rate_counter==i_data_rate)) begin
+        Data_len_counter <= Data_len_counter + 1;
+		trigger_data_rate_counter <=1;
+	
+	end
+end
+
+
+//data rate counter 
+always @(posedge i_clk or negedge i_rst_n) begin
+    if (!i_rst_n)
+        Data_rate_counter <= 0;
+    else if (trigger_data_rate_counter && (Data_rate_counter!=i_data_rate))
+        Data_rate_counter <= Data_rate_counter + 1;
+	else 
+		Data_rate_counter <= 0;
+end
+
+
+//fifo_re logic
+always @(posedge i_clk or negedge i_rst_n) begin
+    if (!i_rst_n)
+        trigger_data_rate_counter_del <= 0;
+    else 
+        trigger_data_rate_counter_del <= trigger_data_rate_counter;
+end
+
+assign o_fifo_re = trigger_data_rate_counter&trigger_data_rate_counter_del;
+
+
+
+endmodule 

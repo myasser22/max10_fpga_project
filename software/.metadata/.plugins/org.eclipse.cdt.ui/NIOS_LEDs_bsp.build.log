@@ -1,0 +1,6 @@
+23:09:58 **** Clean-only build of configuration Nios II for project NIOS_LEDs_bsp ****
+make clean 
+[BSP clean complete]
+
+23:10:02 Build Finished (took 3s.520ms)
+

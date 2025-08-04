@@ -1,0 +1,4 @@
+eclipse.preferences.version=1
+newSoftwareExampleWizardPage.defaultLocation=C\:\\Users\\mahmo\\Desktop\\FPGA_Task\\nios2_pre\\software\\NIOS_LEDs
+newSoftwareExampleWizardPage.sopcinfoFile=C\:\\Users\\mahmo\\Desktop\\FPGA_Task\\nios2_pre\\nios2_pre.sopcinfo
+newSoftwareExampleWizardPage2.newBspLocation=C\:\\Users\\mahmo\\Desktop\\FPGA_Task\\nios2_pre\\software\\NIOS_LEDs_bsp

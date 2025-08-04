@@ -1,0 +1,1659 @@
+m255
+K4
+z2
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/mahmo/Desktop/FPGA Task/nios2_pre/simulation/modelsim
+valtera_avalon_sc_fifo
+Z0 !s110 1754325588
+!i10b 1
+!s100 ]mAG1^>5PZBRVLh0=0IcQ3
+InSVRek1]W@gdnCM[QJM;22
+Z1 dC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/simulation/modelsim
+Z2 w1754252823
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_avalon_sc_fifo.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_avalon_sc_fifo.v
+!i122 632
+L0 21 895
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z5 !s108 1754325588.000000
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_avalon_sc_fifo.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_avalon_sc_fifo.v|
+!i113 0
+Z6 o-vlog01compat -work nios2_pre -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z7 !s92 -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z8 tCvgOpt 0
+valtera_merlin_arb_adder
+Z9 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z10 !s110 1754325590
+!i10b 1
+!s100 i`gEcf6CXTclhiOMi9mRD2
+I^AfYUbaGU9R8`;ghCYQ9e1
+S1
+R1
+Z11 w1754252824
+Z12 8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_arbitrator.sv
+Z13 FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_arbitrator.sv
+!i122 648
+L0 228 45
+R3
+R4
+r1
+!s85 0
+31
+Z14 !s108 1754325590.000000
+Z15 !s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_arbitrator.sv|
+Z16 !s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_arbitrator.sv|
+!i113 0
+Z17 o-sv -work nios2_pre -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z18 !s92 -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R8
+valtera_merlin_arbitrator
+R9
+R10
+!i10b 1
+!s100 ]2njmcIAE=WRz[E876GaK3
+IKNVIX@lI;N@76B;`d_i3a1
+S1
+R1
+R11
+R12
+R13
+!i122 648
+L0 103 121
+R3
+R4
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R18
+R8
+valtera_merlin_burst_uncompressor
+R9
+Z19 !s110 1754325592
+!i10b 1
+!s100 f5?g@0D[3mRE6h_kkF_Tg3
+IiS8^QH]2iK[4jgczH_;bm2
+S1
+R1
+R2
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_burst_uncompressor.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_burst_uncompressor.sv
+!i122 660
+L0 40 256
+R3
+R4
+r1
+!s85 0
+31
+Z20 !s108 1754325592.000000
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_burst_uncompressor.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_burst_uncompressor.sv|
+!i113 0
+R17
+R18
+R8
+valtera_merlin_master_agent
+R9
+R19
+!i10b 1
+!s100 0Oa@3`81E13?iQ<2;9MB33
+IoT4MU=LkQcVMe9AV[^[7;0
+S1
+R1
+R2
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_master_agent.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_master_agent.sv
+!i122 661
+L0 28 276
+R3
+R4
+r1
+!s85 0
+31
+R20
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_master_agent.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_master_agent.sv|
+!i113 0
+R17
+R18
+R8
+valtera_merlin_master_translator
+R9
+R19
+!i10b 1
+!s100 o>ENGIJPW0E@]:Z7j_`I^3
+IRJ]71jF2Qbf<:MfGLk;e40
+S1
+R1
+R2
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_master_translator.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_master_translator.sv
+!i122 663
+L0 32 525
+R3
+R4
+r1
+!s85 0
+31
+R20
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_master_translator.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_master_translator.sv|
+!i113 0
+R17
+R18
+R8
+valtera_merlin_slave_agent
+R9
+R19
+!i10b 1
+!s100 I8>8B3JF>nfQ6U@U;F<c<0
+I_?U@n_jRg>JQhdzH;DOIg2
+S1
+R1
+R2
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_agent.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_agent.sv
+!i122 659
+L0 34 588
+R3
+R4
+r1
+!s85 0
+31
+R20
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_agent.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_agent.sv|
+!i113 0
+R17
+R18
+R8
+valtera_merlin_slave_translator
+R9
+R19
+!i10b 1
+!s100 n?8_4jLIz<NL:?<dYjeFI3
+Iz@DJRWd5l0Z2XV<H285:f1
+S1
+R1
+R2
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_translator.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_translator.sv
+!i122 662
+L0 35 448
+R3
+R4
+r1
+!s85 0
+31
+R20
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_translator.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_translator.sv|
+!i113 0
+R17
+R18
+R8
+valtera_merlin_traffic_limiter
+R9
+Z21 !s110 1753735945
+!i10b 1
+!s100 [`1KDRh>OK9jM;NBL4H4Q1
+I=>1iATRo0echTGVje`^6z0
+S1
+R1
+Z22 w1753734343
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_traffic_limiter.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_traffic_limiter.sv
+!i122 505
+L0 49 737
+R3
+R4
+r1
+!s85 0
+31
+Z23 !s108 1753735945.000000
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_traffic_limiter.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_traffic_limiter.sv|
+!i113 0
+R17
+R18
+R8
+valtera_reset_controller
+R0
+!i10b 1
+!s100 oA9lUzaO95KXSKU3fUHXM0
+I5d;JjG]4<[zhOEYc=fUF]2
+R1
+Z24 w1754252819
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_reset_controller.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_reset_controller.v
+!i122 628
+L0 42 278
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_reset_controller.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_reset_controller.v|
+!i113 0
+R6
+R7
+R8
+valtera_reset_synchronizer
+R0
+!i10b 1
+!s100 D^dgdIfBaVUo6:<:oWOdC3
+IFBnPL9W2Dm`F>l]:Vm`YT3
+R1
+R24
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_reset_synchronizer.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_reset_synchronizer.v
+!i122 629
+L0 24 63
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_reset_synchronizer.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_reset_synchronizer.v|
+!i113 0
+R6
+R7
+R8
+vdata_flow_controller
+Z25 !s110 1754325589
+!i10b 1
+!s100 6QW`2jjmFZ]AD;dgkljhZ2
+I3doLU@Q:cfj;=0N[Lm5JW1
+R1
+Z26 w1754252807
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/data_flow_controller.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/data_flow_controller.v
+!i122 640
+L0 1 149
+R3
+R4
+r1
+!s85 0
+31
+Z27 !s108 1754325589.000000
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/data_flow_controller.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/data_flow_controller.v|
+!i113 0
+R6
+R7
+R8
+vload_fifo_machine
+R25
+!i10b 1
+!s100 QbI`k3_zUYhOYmY<HYGZ[2
+IibMZ;Gm5OBNV_f[G?OedN2
+R1
+R26
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/load_fifo_machine.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/load_fifo_machine.v
+!i122 641
+L0 1 118
+R3
+R4
+r1
+!s85 0
+31
+R27
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/load_fifo_machine.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/load_fifo_machine.v|
+!i113 0
+R6
+R7
+R8
+vnios2_pre
+!s110 1754325587
+!i10b 1
+!s100 TecZ]8EY:jB0?i:A2@5Ya2
+I0;T[WF>ojdN?l>K<9AG2T1
+R1
+w1754252806
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/nios2_pre.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/nios2_pre.v
+!i122 627
+L0 6 237
+R3
+R4
+r1
+!s85 0
+31
+!s108 1754325587.000000
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/nios2_pre.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/nios2_pre.v|
+!i113 0
+R6
+!s92 -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R8
+vnios2_pre_DEBUG
+R10
+!i10b 1
+!s100 YbK@zK>dD0WinehzOTC]n2
+I3nQ4VBQ3XgTSnCV4HBzOk2
+R1
+R26
+Z28 8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_DEBUG.v
+Z29 FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_DEBUG.v
+!i122 644
+L0 331 257
+R3
+R4
+r1
+!s85 0
+31
+R14
+Z30 !s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_DEBUG.v|
+Z31 !s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_DEBUG.v|
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@d@e@b@u@g
+vnios2_pre_DEBUG_scfifo_r
+R10
+!i10b 1
+!s100 Ka:Y7dlQZCZ56>B[_KHdZ0
+IO33m]R42k;8bM7]<]V;Ho0
+R1
+R26
+R28
+R29
+!i122 644
+L0 243 78
+R3
+R4
+r1
+!s85 0
+31
+R14
+R30
+R31
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@d@e@b@u@g_scfifo_r
+vnios2_pre_DEBUG_scfifo_w
+R10
+!i10b 1
+!s100 6YTW3z1fU89_VD^m38JN90
+IUkQzVjTE0TWP5@WX]hV>D0
+R1
+R26
+R28
+R29
+!i122 644
+L0 78 76
+R3
+R4
+r1
+!s85 0
+31
+R14
+R30
+R31
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@d@e@b@u@g_scfifo_w
+vnios2_pre_DEBUG_sim_scfifo_r
+R10
+!i10b 1
+!s100 9FPk9Jal>aPXc=J_7zaf02
+IoJ<SUl;T_70UcS3;I[]7V2
+R1
+R26
+R28
+R29
+!i122 644
+L0 164 69
+R3
+R4
+r1
+!s85 0
+31
+R14
+R30
+R31
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@d@e@b@u@g_sim_scfifo_r
+vnios2_pre_DEBUG_sim_scfifo_w
+R10
+!i10b 1
+!s100 Hel05Dck>18WT^Nkk0=RE2
+IOZ6=lg<`bW@=aAVfIzo;F3
+R1
+R26
+R28
+R29
+!i122 644
+L0 21 47
+R3
+R4
+r1
+!s85 0
+31
+R14
+R30
+R31
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@d@e@b@u@g_sim_scfifo_w
+vnios2_pre_irq_mapper
+R9
+R10
+!i10b 1
+!s100 gCGdEb[n<MRPa`]b_DL3j0
+IG=mI5Mkj9l9@fQP`9a2?T2
+S1
+R1
+R24
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_irq_mapper.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_irq_mapper.sv
+!i122 645
+L0 31 27
+R3
+R4
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_irq_mapper.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_irq_mapper.sv|
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0
+R0
+!i10b 1
+!s100 0=eAinDT<hK:=LeLYG^VA0
+IN8eE@faF2o7[46b2_]`nf3
+R1
+R24
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0.v
+!i122 630
+L0 9 1881
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0.v|
+!i113 0
+R6
+R7
+R8
+vnios2_pre_mm_interconnect_0_avalon_st_adapter
+R0
+!i10b 1
+!s100 VXja9XHdnGV4?3l7bKdH80
+I68:IeMVXA@h1]zlEKNJBd0
+R1
+Z32 w1754252826
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_avalon_st_adapter.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_avalon_st_adapter.v
+!i122 631
+L0 9 194
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_avalon_st_adapter.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_avalon_st_adapter.v|
+!i113 0
+R6
+R7
+R8
+vnios2_pre_mm_interconnect_0_avalon_st_adapter_error_adapter_0
+R9
+R10
+!i10b 1
+!s100 dez3[jdo9o3IKZ3hc1VaB0
+Ie^BBY1YH6U?XKlneceU>=2
+S1
+R1
+R32
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv
+!i122 646
+L0 66 41
+R3
+R4
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv|
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_cmd_demux
+R9
+Z33 !s110 1754325591
+!i10b 1
+!s100 _U8OFPT:12XJj6[V[UGnl0
+IiY:F521ojN<loQ]k^Rg`R3
+S1
+R1
+R2
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_demux.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_demux.sv
+!i122 654
+L0 43 102
+R3
+R4
+r1
+!s85 0
+31
+Z34 !s108 1754325591.000000
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_demux.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_demux.sv|
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_cmd_demux_001
+R9
+R33
+!i10b 1
+!s100 ?JN85hhLkDWY>OgBWa3LE0
+IF7?;kjMA9BEDbYCJ;>3A_0
+S1
+R1
+R11
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_demux_001.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_demux_001.sv
+!i122 653
+Z35 L0 43 72
+R3
+R4
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_demux_001.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_demux_001.sv|
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_cmd_mux
+R9
+R10
+!i10b 1
+!s100 5EjDllOeQ5OTDSgLCLzg03
+IbL`=WEFlaSBl:YAD9^a4d2
+S1
+R1
+R11
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_mux.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_mux.sv
+!i122 652
+L0 51 44
+R3
+R4
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_mux.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_mux.sv|
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_cmd_mux_002
+R9
+R10
+!i10b 1
+!s100 N;YFFCoDX:BAQV[4RFXK30
+ITTnNk4Khd7`fcMjUMO49Z0
+S1
+R1
+R11
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_mux_002.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_mux_002.sv
+!i122 651
+L0 51 270
+R3
+R4
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_mux_002.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_mux_002.sv|
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_router
+R9
+R19
+!i10b 1
+!s100 gQ78Xf8fE59Dl@0Nc3K?73
+IC[=QTV^n9VY>bGLDSGgk02
+S1
+R1
+R2
+Z36 8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router.sv
+Z37 FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router.sv
+!i122 658
+L0 84 156
+R3
+R4
+r1
+!s85 0
+31
+R34
+Z38 !s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router.sv|
+Z39 !s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router.sv|
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_router_001
+R9
+R33
+!i10b 1
+!s100 526d8:UjHeAMb2d0e70kf0
+I>JiA575Qe>LL9lO;g;c_D3
+S1
+R1
+R2
+Z40 8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_001.sv
+Z41 FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_001.sv
+!i122 657
+L0 84 142
+R3
+R4
+r1
+!s85 0
+31
+R34
+Z42 !s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_001.sv|
+Z43 !s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_001.sv|
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_router_001_default_decode
+R9
+R33
+!i10b 1
+!s100 oEebE:L[[?Ok2^V[`Vzef3
+Ib;FeilaGf4gzoHeFgURM33
+S1
+R1
+R2
+R40
+R41
+!i122 657
+Z44 L0 45 37
+R3
+R4
+r1
+!s85 0
+31
+R34
+R42
+R43
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_router_002
+R9
+R33
+!i10b 1
+!s100 n=iQRQN`bo4UBT?zgz_IS3
+I@jTM05kVko_3W7afXCTBY0
+S1
+R1
+R2
+Z45 8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_002.sv
+Z46 FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_002.sv
+!i122 656
+L0 84 130
+R3
+R4
+r1
+!s85 0
+31
+R34
+Z47 !s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_002.sv|
+Z48 !s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_002.sv|
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_router_002_default_decode
+R9
+R33
+!i10b 1
+!s100 1Yo2l960LiJ9IaJXT9HY<3
+IemmT0>G<EYW4z@LDa:RE30
+S1
+R1
+R2
+R45
+R46
+!i122 656
+R44
+R3
+R4
+r1
+!s85 0
+31
+R34
+R47
+R48
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_router_004
+R9
+R33
+!i10b 1
+!s100 ;Ih55olY`H_W]amzoZ@Ck2
+IcLiY_nfJY4l=XF1U]WCjd2
+S1
+R1
+R2
+Z49 8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_004.sv
+Z50 FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_004.sv
+!i122 655
+L0 84 139
+R3
+R4
+r1
+!s85 0
+31
+R34
+Z51 !s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_004.sv|
+Z52 !s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_004.sv|
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_router_004_default_decode
+R9
+R33
+!i10b 1
+!s100 GJO44:2o5AeZ[8=e_HdM<3
+Iz2Oi7YSmk[?adGRVRa1FG3
+S1
+R1
+R2
+R49
+R50
+!i122 655
+R44
+R3
+R4
+r1
+!s85 0
+31
+R34
+R51
+R52
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_router_default_decode
+R9
+R19
+!i10b 1
+!s100 kMD@FoB[g6^zcdJU3`9L_0
+I=_V73P`>U^B6IN:@j`Om61
+S1
+R1
+R2
+R36
+R37
+!i122 658
+R44
+R3
+R4
+r1
+!s85 0
+31
+R34
+R38
+R39
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_rsp_demux
+R9
+R10
+!i10b 1
+!s100 mYAEBL7g^nVSU=?XJZ7Lh0
+IH>VX3m[J`zXI@BD^ZXhnT2
+S1
+R1
+R11
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_demux.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_demux.sv
+!i122 650
+L0 43 57
+R3
+R4
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_demux.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_demux.sv|
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_rsp_demux_002
+R9
+R21
+!i10b 1
+!s100 HneJ3Ye;QK7bgP`2:=T8`0
+I0HQ]B_aEPndCzV^F82O<M0
+S1
+R1
+R22
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_demux_002.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_demux_002.sv
+!i122 499
+R35
+R3
+R4
+r1
+!s85 0
+31
+R23
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_demux_002.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_demux_002.sv|
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_rsp_mux
+R9
+R10
+!i10b 1
+!s100 [?YNL3E801e`Jc2?R:[7c2
+Ib89JQX7M@KE7CGIVe^AAK3
+S1
+R1
+R11
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_mux.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_mux.sv
+!i122 649
+L0 51 333
+R3
+R4
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_mux.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_mux.sv|
+!i113 0
+R17
+R18
+R8
+vnios2_pre_mm_interconnect_0_rsp_mux_001
+R9
+R10
+!i10b 1
+!s100 ^]<W0L_;U4fMz`RJaL>eo1
+I7CdeZ8jbN`Km3>PKn6k;a1
+S1
+R1
+R11
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_mux_001.sv
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_mux_001.sv
+!i122 647
+L0 51 293
+R3
+R4
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_mux_001.sv|
+!s90 -reportprogress|300|-sv|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_mux_001.sv|
+!i113 0
+R17
+R18
+R8
+vnios2_pre_NIOS_LEDs
+R0
+!i10b 1
+!s100 z>Zzj5iKoO38US9R9ZJ?>0
+Im`zcl^^2HRJC331ik_EkN3
+R1
+w1754252808
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs.v
+!i122 634
+L0 9 58
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs.v|
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds
+vnios2_pre_NIOS_LEDs_cpu
+R25
+!i10b 1
+!s100 fYfnTO<7Bngcm8cOG^Qc^3
+IRm0zW_b_jQ73kd54<[S031
+R1
+R2
+Z53 8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu.v
+Z54 FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu.v
+!i122 635
+L0 2834 2824
+R3
+R4
+r1
+!s85 0
+31
+R5
+Z55 !s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu.v|
+Z56 !s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu.v|
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu
+vnios2_pre_NIOS_LEDs_cpu_debug_slave_sysclk
+R25
+!i10b 1
+!s100 A5[`C[fH1X]WH@lMDQBha3
+I4QzPO?G@ANH`Zi]m8X97?2
+R1
+R2
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_sysclk.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_sysclk.v
+!i122 636
+L0 21 141
+R3
+R4
+r1
+!s85 0
+31
+R27
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_sysclk.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_sysclk.v|
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_debug_slave_sysclk
+vnios2_pre_NIOS_LEDs_cpu_debug_slave_tck
+R25
+!i10b 1
+!s100 h=R<bM2iN6;GVD3il4BfV3
+IJ5mZ]]SCdcU12aP[o??eC2
+R1
+R2
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_tck.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_tck.v
+!i122 637
+L0 21 218
+R3
+R4
+r1
+!s85 0
+31
+R27
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_tck.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_tck.v|
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_debug_slave_tck
+vnios2_pre_NIOS_LEDs_cpu_debug_slave_wrapper
+R25
+!i10b 1
+!s100 d?RG^zl2hNX;UPnQ=aF^a2
+Iz;jfE<96Kl`kJ1kk3SYK^1
+R1
+R2
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_wrapper.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_wrapper.v
+!i122 638
+L0 21 201
+R3
+R4
+r1
+!s85 0
+31
+R27
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_wrapper.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_wrapper.v|
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_debug_slave_wrapper
+vnios2_pre_NIOS_LEDs_cpu_nios2_avalon_reg
+R25
+!i10b 1
+!s100 2Z`LhH2]XaJ14Sl9MhLhF1
+I9Z>]]d2fmOfTz>l6lm7?A0
+R1
+R2
+R53
+R54
+!i122 635
+L0 2023 83
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_avalon_reg
+vnios2_pre_NIOS_LEDs_cpu_nios2_oci
+R25
+!i10b 1
+!s100 f_:Gj4aJ0XgjaR>QNFgNJ1
+IK`_R4kVC1U<E[bPX@R9dT0
+R1
+R2
+R53
+R54
+!i122 635
+L0 2362 462
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_oci
+vnios2_pre_NIOS_LEDs_cpu_nios2_oci_break
+R0
+!i10b 1
+!s100 7lQ7j?6]eb9SgeM_a4Ae50
+IXPJ?8W4_bhWnU6?l2AVoX2
+R1
+R2
+R53
+R54
+!i122 635
+L0 295 283
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_oci_break
+vnios2_pre_NIOS_LEDs_cpu_nios2_oci_compute_input_tm_cnt
+R25
+!i10b 1
+!s100 Z^OhO`PXBlkR^fQ41]e951
+IVW;8LmTcOMhj]C@[aH`4a2
+R1
+R2
+R53
+R54
+!i122 635
+L0 1265 62
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_oci_compute_input_tm_cnt
+vnios2_pre_NIOS_LEDs_cpu_nios2_oci_dbrk
+R25
+!i10b 1
+!s100 iGO`YEVZ]d;Jd]WDW>ilV2
+I?I=jGeaZN1Ye4gGjmZ1d;2
+R1
+R2
+R53
+R54
+!i122 635
+L0 795 177
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_oci_dbrk
+vnios2_pre_NIOS_LEDs_cpu_nios2_oci_debug
+R0
+!i10b 1
+!s100 H;TK49KlZo21MlF?E@LRi2
+I>eDgVKVfHHfo]UX]RTZVk2
+R1
+R2
+R53
+R54
+!i122 635
+L0 153 132
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_oci_debug
+vnios2_pre_NIOS_LEDs_cpu_nios2_oci_dtrace
+R25
+!i10b 1
+!s100 6<kd>@_H6cg;Z3_z_b0d_1
+I8<d@@Ei^P:YKUzHU5KdI10
+R1
+R2
+R53
+R54
+!i122 635
+L0 1183 72
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_oci_dtrace
+vnios2_pre_NIOS_LEDs_cpu_nios2_oci_fifo
+R25
+!i10b 1
+!s100 >0YTQ?8gB9kJ3KeePQXnK3
+I9W7LzQmZ<c8Q2QbV8_@[c1
+R1
+R2
+R53
+R54
+!i122 635
+L0 1427 476
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_oci_fifo
+vnios2_pre_NIOS_LEDs_cpu_nios2_oci_fifo_cnt_inc
+R25
+!i10b 1
+!s100 ?=dZEYeMT1KCziKXhNQ?41
+I^FD7B55;QN]cILCGD:A@I0
+R1
+R2
+R53
+R54
+!i122 635
+L0 1380 37
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_oci_fifo_cnt_inc
+vnios2_pre_NIOS_LEDs_cpu_nios2_oci_fifo_wrptr_inc
+R25
+!i10b 1
+!s100 nG5`OdTOg0I30oF1ZU?Hd2
+IB@9KIi9e4?]3@i;JA3dC12
+R1
+R2
+R53
+R54
+!i122 635
+L0 1337 33
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_oci_fifo_wrptr_inc
+vnios2_pre_NIOS_LEDs_cpu_nios2_oci_im
+R25
+!i10b 1
+!s100 3I1Kj=;8^^aNRSfkAod_i2
+IYjT7WN:ZbOG=ZAI7nMX_X1
+R1
+R2
+R53
+R54
+!i122 635
+L0 1936 60
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_oci_im
+vnios2_pre_NIOS_LEDs_cpu_nios2_oci_itrace
+R25
+!i10b 1
+!s100 Bzi]YAClK0H?gNQC2:YZa1
+IkSRiVcQ9jGmE@<FkQk`3M3
+R1
+R2
+R53
+R54
+!i122 635
+L0 982 123
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_oci_itrace
+vnios2_pre_NIOS_LEDs_cpu_nios2_oci_pib
+R25
+!i10b 1
+!s100 Li0YoPYS==9X1:ZMURL[F2
+IZJ8o0iNJ?J8dfIJIlChNf0
+R1
+R2
+R53
+R54
+!i122 635
+L0 1913 13
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_oci_pib
+vnios2_pre_NIOS_LEDs_cpu_nios2_oci_td_mode
+R25
+!i10b 1
+!s100 _jIoUI2NSCaViLYLLkHJ^3
+I]5ddOmofB>mOnABI@Po]V1
+R1
+R2
+R53
+R54
+!i122 635
+L0 1115 58
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_oci_td_mode
+vnios2_pre_NIOS_LEDs_cpu_nios2_oci_xbrk
+R25
+!i10b 1
+!s100 AaD8S9SefQIdZWFHmi`<I1
+IIe4N9G5I@[o9LJM^J1?c23
+R1
+R2
+R53
+R54
+!i122 635
+L0 588 197
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_oci_xbrk
+vnios2_pre_NIOS_LEDs_cpu_nios2_ocimem
+R25
+!i10b 1
+!s100 [bcMe_Qb`Ff^7FF_;__G<3
+I55WAV2AY?PC63[H;:0lXi3
+R1
+R2
+R53
+R54
+!i122 635
+L0 2181 171
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_ocimem
+vnios2_pre_NIOS_LEDs_cpu_nios2_performance_monitors
+R25
+!i10b 1
+!s100 DJ8Rf<P=Jc@Ge3S`;GfaD3
+I?QeI_FR^mchlU1c[Ci;k92
+R1
+R2
+R53
+R54
+!i122 635
+L0 2006 7
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_nios2_performance_monitors
+vnios2_pre_NIOS_LEDs_cpu_ociram_sp_ram_module
+R25
+!i10b 1
+!s100 15RhGmR^9>bIUX^VZ>2l>3
+Ih;Un81dU=oonFlXV]AK1]2
+R1
+R2
+R53
+R54
+!i122 635
+L0 2116 55
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_ociram_sp_ram_module
+vnios2_pre_NIOS_LEDs_cpu_register_bank_a_module
+R0
+!i10b 1
+!s100 Qf=_<i6am^T0a88^b`@C;2
+IaGNCW`z^P[3`Qb=2Q]A2k1
+R1
+R2
+R53
+R54
+!i122 635
+L0 21 56
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_register_bank_a_module
+vnios2_pre_NIOS_LEDs_cpu_register_bank_b_module
+R0
+!i10b 1
+!s100 h]^>DXAAd5k5a5C4OSh[L1
+IDHl=BJ8AUhcizKOT28cm?1
+R1
+R2
+R53
+R54
+!i122 635
+L0 87 56
+R3
+R4
+r1
+!s85 0
+31
+R5
+R55
+R56
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_register_bank_b_module
+vnios2_pre_NIOS_LEDs_cpu_test_bench
+R25
+!i10b 1
+!s100 18^9[<<cbFJQz3ziFfVJN2
+IAd`Zhm7iac_m8JVNLz6GR1
+R1
+R2
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_test_bench.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_test_bench.v
+!i122 639
+L0 21 635
+R3
+R4
+r1
+!s85 0
+31
+R27
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_test_bench.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_test_bench.v|
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@n@i@o@s_@l@e@ds_cpu_test_bench
+vnios2_pre_SRAM
+R0
+!i10b 1
+!s100 oXjCBCzHgQf2`<@BCGAUU1
+IG6AU82G1XRzDV<I9oR;hm0
+R1
+w1754252809
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_SRAM.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_SRAM.v
+!i122 633
+L0 21 65
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_SRAM.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_SRAM.v|
+!i113 0
+R6
+R7
+R8
+nnios2_pre_@s@r@a@m
+vsynch_fifo
+R25
+!i10b 1
+!s100 :C]I7G=zz:zUae_><GI331
+IJ>9320YN33:LZS9Fc=9XZ2
+R1
+R26
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/synch_fifo.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/synch_fifo.v
+!i122 642
+L0 1 68
+R3
+R4
+r1
+!s85 0
+31
+R27
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/synch_fifo.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/synch_fifo.v|
+!i113 0
+R6
+R7
+R8
+vtransmit_data_machine
+R25
+!i10b 1
+!s100 MJ]Pa25bQgEjDIROMi2z@2
+INLXc?S_P^n]o@XkdzM1bF0
+R1
+R26
+8C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/transmit_data_machine.v
+FC:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/transmit_data_machine.v
+!i122 643
+L0 1 72
+R3
+R4
+r1
+!s85 0
+31
+R27
+!s107 C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/transmit_data_machine.v|
+!s90 -reportprogress|300|-vlog01compat|-work|nios2_pre|+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules|C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/transmit_data_machine.v|
+!i113 0
+R6
+R7
+R8

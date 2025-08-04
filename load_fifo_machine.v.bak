@@ -1,0 +1,71 @@
+module load_fifo_machine (
+
+  input  wire 					i_clk
+ ,input  wire 					i_rst_n
+ ,input  wire					i_en
+ ,input  wire	[31:0]			i_data_in
+ ,input	 wire					i_fifo_full
+ ,output reg					o_fifo_we
+ ,output reg     [3:0]			o_fifo_data_in
+ ,output reg					o_load_fifo_done 
+
+);
+
+parameter  // synopsys enum states
+IDLE =  1'b0, 
+SHIFT = 1'b1;
+
+reg current_state , next_state ;
+reg [2:0] counter;
+reg trigger_counter;
+
+
+//sequential Logic
+always @ (posedge i_clk or negedge i_rst_n)
+if (!i_rst_n)
+current_state <= IDLE;
+else
+current_state <= next_state;
+
+//next_state logic and output logic - combined so as to share state decode logic
+always @ (*)
+begin
+	 trigger_counter=0; o_load_fifo_done=0;
+	case (current_state)
+	IDLE:begin
+		 trigger_counter=0; o_load_fifo_done=0;
+		if (i_en) next_state=SHIFT;
+		else next_state =IDLE;
+		end
+	SHIFT:begin
+		trigger_counter=1'b1;
+		if ((counter==111) || i_fifo_full ) begin 
+			next_state=IDLE;
+			o_load_fifo_done=1'b1;
+		end
+		else	
+		next_state=SHIFT;
+		end
+		
+	default :  next_state =IDLE; 
+	endcase
+	
+	
+end
+
+always @(posedge i_clk or negedge i_rst_n) begin
+    if (!i_rst_n) begin
+        counter <= 0;
+		o_fifo_data_in<= 4'b0000;
+		o_fifo_we<=0;
+	end
+    else if (trigger_counter && !(counter==3'b111)) begin
+        counter <= counter + 1;
+		o_fifo_data_in <= i_data_in>>4;
+		o_fifo_we<=1'b1;
+	end
+end
+
+
+
+endmodule 

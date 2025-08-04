@@ -1,0 +1,179 @@
+module data_flow_controller 
+#(parameter DATA_LENGHTH_COUNTER=16,
+  parameter DATA_RATE_RANGE=2500 
+ )
+(
+input [1:0] address
+,input chipselect
+,input clk
+,input read
+,input reset_n
+,input write
+,input [31:0] writedata
+,output reg [31:0] readdata
+,output wire [3:0] data_out   
+);
+
+
+wire [$clog2(DATA_LENGHTH_COUNTER+1)-1:0] 	data_len;
+wire [$clog2(DATA_RATE_RANGE+1)-1:0] 		transmit_rate;
+wire 										st_transmit;
+reg 										trigger_ld_fifo;
+reg 										trigger_transmit_data;
+wire 										start_ld_fifo;
+wire 										ld_fifo_done;
+wire 								        trnasmit_data_done;
+
+//fifo signals
+wire fifo_empty, fifo_full,fifo_we,fifo_re;
+wire [3:0] fifo_data_in;
+wire writing_in_fifo,transmit_outside;
+
+//RegFile signals
+reg [31:0] creg, data_reg; 
+wire [31:0] status_reg;	
+
+//main fsm
+parameter [1:0] // synopsys enum states
+IDLE 	   	  = 2'b00, 
+LOAD_FIFO	  = 2'b01,
+TRANSMIT_DATA = 2'b10;
+reg  [1:0] current_state , next_state ;
+
+
+//sequential Logic
+always @ (posedge clk or negedge reset_n)
+if (!reset_n)
+current_state <= IDLE;
+else
+current_state <= next_state;
+
+//next_state logic and output logic
+always @ (*)
+begin
+	trigger_ld_fifo <=1'b0;
+	trigger_transmit_data <=1'b0;
+	case (current_state)
+	IDLE:begin
+		if (start_ld_fifo) next_state=LOAD_FIFO;
+		else if (st_transmit)  next_state=TRANSMIT_DATA;
+		else next_state =IDLE;		
+	end
+	LOAD_FIFO:begin
+		trigger_ld_fifo <=1'b1;
+		if (ld_fifo_done) next_state=IDLE;
+		else next_state =LOAD_FIFO;
+	end
+	TRANSMIT_DATA:begin
+	trigger_transmit_data <=1'b1;
+	if (trnasmit_data_done) next_state=IDLE;
+	else next_state =TRANSMIT_DATA;		
+	end
+	
+	default :  next_state =IDLE; 	
+	endcase	
+end
+
+
+
+
+//load fifo machine 
+
+load_fifo_machine I01load_fifo_machine(
+.i_clk(clk)
+,.i_rst_n(reset_n)
+,.i_en(trigger_ld_fifo)
+,.i_data_in(data_reg)
+,.i_fifo_full(fifo_full)
+,.o_fifo_we(fifo_we)
+,.o_fifo_data_in(fifo_data_in)
+,.o_load_fifo_done(ld_fifo_done) 
+
+);
+
+
+//transmit data machine
+transmit_data_machine  # (.DATA_LENGHTH_COUNTER(DATA_LENGHTH_COUNTER),.DATA_RATE_RANGE(DATA_RATE_RANGE)) I01transmit_data_machine(
+.i_clk(clk)
+,.i_rst_n(reset_n)
+,.i_en(trigger_transmit_data)
+,.i_Data_len(data_len)
+,.i_data_rate(transmit_rate)
+,.i_fifo_empty(fifo_empty)
+//,.i_data_in(fifo_data_out)
+,.o_fifo_re(fifo_re)
+//,.o_data_out(data_out)
+,.o_transmit_done(trnasmit_data_done)
+
+);
+
+//sync_fifo instance
+synch_fifo #(.DATA_WIDTH(4),.DEPTH(DATA_LENGHTH_COUNTER)) fifo_train(
+ .i_clk (clk)
+ ,.i_rst_n (reset_n)
+ ,.i_write_en (fifo_we)
+ ,.i_data_in (fifo_data_in)
+ ,.i_read_en (fifo_re)
+ ,.o_data_out (data_out)
+ ,.o_empty (fifo_empty)
+ ,.o_full(fifo_full)
+);
+
+//indication for fifo loading process
+assign writing_in_fifo = trigger_ld_fifo && !ld_fifo_done;
+
+//indication for transmiting via PIO
+assign transmit_outside = trigger_transmit_data && !trnasmit_data_done;
+
+
+
+//Avalon write 	
+always @ ( posedge clk or negedge reset_n ) begin
+	if ( !reset_n) begin
+		creg 		<= 32'b0;
+		data_reg 	<= 32'b0;
+	end //if
+	else if ( chipselect && write && !writing_in_fifo )
+	begin
+		case ( address )
+			0 			: creg 		 <= writedata;
+			1 			: data_reg 	 <= writedata;
+		endcase
+	end //else
+		else
+		begin
+			creg <= creg;
+			data_reg <= data_reg;
+		end
+end
+
+//Avalon read 
+always @ ( posedge clk or negedge reset_n ) begin
+	if ( !reset_n) begin
+		readdata 	<= 32'b0;
+	end //if
+	else if ( chipselect && read )
+		begin
+			case ( address )
+				0 : readdata <= creg;
+				1 : readdata <= data_reg;
+				2 : readdata <= status_reg;
+			endcase
+		end
+		else
+			readdata <= 32'b0;
+end
+
+
+assign start_ld_fifo = creg[0];
+assign transmit_rate = creg[12:1];
+assign data_len = creg [28:13];
+assign st_transmit = creg[29];
+assign status_reg={ld_fifo_done,trnasmit_data_done,writing_in_fifo,transmit_outside,fifo_empty,fifo_full,26'h0};
+
+
+
+
+
+
+endmodule

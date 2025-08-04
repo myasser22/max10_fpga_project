@@ -1,0 +1,1336 @@
+# Reading pref.tcl
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do nios2_pre_run_msim_rtl_verilog.do
+# if ![file isdirectory verilog_libs] {
+# 	file mkdir verilog_libs
+# }
+# 
+# vlib verilog_libs/altera_ver
+# ** Warning: (vlib-34) Library already exists at "verilog_libs/altera_ver".
+# Errors: 0, Warnings: 1
+# vmap altera_ver ./verilog_libs/altera_ver
+# QuestaSim-64 vmap 2021.1 Lib Mapping Utility 2021.01 Jan 19 2021
+# vmap altera_ver ./verilog_libs/altera_ver 
+# Copying E:/questasim64_2021.1/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# vlog -vlog01compat -work altera_ver {e:/intelfpga/18.1/quartus/eda/sim_lib/altera_primitives.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:40 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work altera_ver e:/intelfpga/18.1/quartus/eda/sim_lib/altera_primitives.v 
+# -- Compiling module global
+# -- Compiling module carry
+# -- Compiling module cascade
+# -- Compiling module carry_sum
+# -- Compiling module exp
+# -- Compiling module soft
+# -- Compiling module opndrn
+# -- Compiling module row_global
+# -- Compiling module TRI
+# -- Compiling module lut_input
+# -- Compiling module lut_output
+# -- Compiling module latch
+# -- Compiling module dlatch
+# -- Compiling module prim_gdff
+# -- Compiling module dff
+# -- Compiling module dffe
+# -- Compiling module dffea
+# -- Compiling module dffeas
+# -- Compiling module dffeas_pr
+# -- Compiling module prim_gtff
+# -- Compiling module tff
+# -- Compiling module tffe
+# -- Compiling module prim_gjkff
+# -- Compiling module jkff
+# -- Compiling module jkffe
+# -- Compiling module prim_gsrff
+# -- Compiling module srff
+# -- Compiling module srffe
+# -- Compiling module clklock
+# -- Compiling module alt_inbuf
+# -- Compiling module alt_outbuf
+# -- Compiling module alt_outbuf_tri
+# -- Compiling module alt_iobuf
+# -- Compiling module alt_inbuf_diff
+# -- Compiling module alt_outbuf_diff
+# -- Compiling module alt_outbuf_tri_diff
+# -- Compiling module alt_iobuf_diff
+# -- Compiling module alt_bidir_diff
+# -- Compiling module alt_bidir_buf
+# -- Compiling UDP PRIM_GDFF_LOW
+# -- Compiling UDP PRIM_GDFF_LOW_SCLR_PRIORITY
+# -- Compiling UDP PRIM_GDFF_HIGH
+# -- Compiling UDP PRIM_GDFF_HIGH_SCLR_PRIORITY
+# 
+# Top level modules:
+# 	global
+# 	carry
+# 	cascade
+# 	carry_sum
+# 	exp
+# 	soft
+# 	opndrn
+# 	row_global
+# 	TRI
+# 	lut_input
+# 	lut_output
+# 	latch
+# 	dlatch
+# 	dff
+# 	dffe
+# 	dffea
+# 	dffeas
+# 	dffeas_pr
+# 	tff
+# 	tffe
+# 	jkff
+# 	jkffe
+# 	srff
+# 	srffe
+# 	clklock
+# 	alt_inbuf
+# 	alt_outbuf
+# 	alt_outbuf_tri
+# 	alt_iobuf
+# 	alt_inbuf_diff
+# 	alt_outbuf_diff
+# 	alt_outbuf_tri_diff
+# 	alt_iobuf_diff
+# 	alt_bidir_diff
+# 	alt_bidir_buf
+# End time: 19:39:41 on Aug 04,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 
+# vlib verilog_libs/lpm_ver
+# ** Warning: (vlib-34) Library already exists at "verilog_libs/lpm_ver".
+# Errors: 0, Warnings: 1
+# vmap lpm_ver ./verilog_libs/lpm_ver
+# QuestaSim-64 vmap 2021.1 Lib Mapping Utility 2021.01 Jan 19 2021
+# vmap lpm_ver ./verilog_libs/lpm_ver 
+# Modifying modelsim.ini
+# vlog -vlog01compat -work lpm_ver {e:/intelfpga/18.1/quartus/eda/sim_lib/220model.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:41 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work lpm_ver e:/intelfpga/18.1/quartus/eda/sim_lib/220model.v 
+# -- Compiling module LPM_MEMORY_INITIALIZATION
+# -- Compiling module LPM_HINT_EVALUATION
+# -- Compiling module LPM_DEVICE_FAMILIES
+# -- Compiling module lpm_constant
+# -- Compiling module lpm_inv
+# -- Compiling module lpm_and
+# -- Compiling module lpm_or
+# -- Compiling module lpm_xor
+# -- Compiling module lpm_bustri
+# -- Compiling module lpm_mux
+# -- Compiling module lpm_decode
+# -- Compiling module lpm_clshift
+# -- Compiling module lpm_add_sub
+# -- Compiling module lpm_compare
+# -- Compiling module lpm_mult
+# -- Compiling module lpm_divide
+# -- Compiling module lpm_abs
+# -- Compiling module lpm_counter
+# -- Compiling module lpm_latch
+# -- Compiling module lpm_ff
+# -- Compiling module lpm_shiftreg
+# -- Compiling module lpm_ram_dq
+# -- Compiling module lpm_ram_dp
+# -- Compiling module lpm_ram_io
+# -- Compiling module lpm_rom
+# -- Compiling module lpm_fifo
+# -- Compiling module lpm_fifo_dc_dffpipe
+# -- Compiling module lpm_fifo_dc_fefifo
+# -- Compiling module lpm_fifo_dc_async
+# -- Compiling module lpm_fifo_dc
+# -- Compiling module lpm_inpad
+# -- Compiling module lpm_outpad
+# -- Compiling module lpm_bipad
+# 
+# Top level modules:
+# 	lpm_constant
+# 	lpm_inv
+# 	lpm_and
+# 	lpm_or
+# 	lpm_xor
+# 	lpm_bustri
+# 	lpm_mux
+# 	lpm_decode
+# 	lpm_clshift
+# 	lpm_add_sub
+# 	lpm_compare
+# 	lpm_mult
+# 	lpm_divide
+# 	lpm_abs
+# 	lpm_counter
+# 	lpm_latch
+# 	lpm_ff
+# 	lpm_shiftreg
+# 	lpm_ram_dq
+# 	lpm_ram_dp
+# 	lpm_ram_io
+# 	lpm_rom
+# 	lpm_fifo
+# 	lpm_fifo_dc
+# 	lpm_inpad
+# 	lpm_outpad
+# 	lpm_bipad
+# End time: 19:39:41 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlib verilog_libs/sgate_ver
+# ** Warning: (vlib-34) Library already exists at "verilog_libs/sgate_ver".
+# Errors: 0, Warnings: 1
+# vmap sgate_ver ./verilog_libs/sgate_ver
+# QuestaSim-64 vmap 2021.1 Lib Mapping Utility 2021.01 Jan 19 2021
+# vmap sgate_ver ./verilog_libs/sgate_ver 
+# Modifying modelsim.ini
+# vlog -vlog01compat -work sgate_ver {e:/intelfpga/18.1/quartus/eda/sim_lib/sgate.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:42 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work sgate_ver e:/intelfpga/18.1/quartus/eda/sim_lib/sgate.v 
+# -- Compiling module oper_add
+# -- Compiling module oper_addsub
+# -- Compiling module mux21
+# -- Compiling module io_buf_tri
+# -- Compiling module io_buf_opdrn
+# -- Compiling module oper_mult
+# -- Compiling module tri_bus
+# -- Compiling module oper_div
+# -- Compiling module oper_mod
+# -- Compiling module oper_left_shift
+# -- Compiling module oper_right_shift
+# -- Compiling module oper_rotate_left
+# -- Compiling module oper_rotate_right
+# -- Compiling module oper_less_than
+# -- Compiling module oper_mux
+# -- Compiling module oper_selector
+# -- Compiling module oper_decoder
+# -- Compiling module oper_bus_mux
+# -- Compiling module oper_latch
+# 
+# Top level modules:
+# 	oper_add
+# 	oper_addsub
+# 	mux21
+# 	io_buf_tri
+# 	io_buf_opdrn
+# 	oper_mult
+# 	tri_bus
+# 	oper_div
+# 	oper_mod
+# 	oper_left_shift
+# 	oper_right_shift
+# 	oper_rotate_left
+# 	oper_rotate_right
+# 	oper_less_than
+# 	oper_mux
+# 	oper_selector
+# 	oper_decoder
+# 	oper_bus_mux
+# 	oper_latch
+# End time: 19:39:42 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlib verilog_libs/altera_mf_ver
+# ** Warning: (vlib-34) Library already exists at "verilog_libs/altera_mf_ver".
+# Errors: 0, Warnings: 1
+# vmap altera_mf_ver ./verilog_libs/altera_mf_ver
+# QuestaSim-64 vmap 2021.1 Lib Mapping Utility 2021.01 Jan 19 2021
+# vmap altera_mf_ver ./verilog_libs/altera_mf_ver 
+# Modifying modelsim.ini
+# vlog -vlog01compat -work altera_mf_ver {e:/intelfpga/18.1/quartus/eda/sim_lib/altera_mf.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:42 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work altera_mf_ver e:/intelfpga/18.1/quartus/eda/sim_lib/altera_mf.v 
+# -- Compiling module lcell
+# -- Compiling module ALTERA_MF_MEMORY_INITIALIZATION
+# -- Compiling module ALTERA_MF_HINT_EVALUATION
+# -- Compiling module ALTERA_DEVICE_FAMILIES
+# -- Compiling module dffp
+# -- Compiling module pll_iobuf
+# -- Compiling module stx_m_cntr
+# -- Compiling module stx_n_cntr
+# -- Compiling module stx_scale_cntr
+# -- Compiling module MF_pll_reg
+# -- Compiling module MF_stratix_pll
+# -- Compiling module arm_m_cntr
+# -- Compiling module arm_n_cntr
+# -- Compiling module arm_scale_cntr
+# -- Compiling module MF_stratixii_pll
+# -- Compiling module ttn_m_cntr
+# -- Compiling module ttn_n_cntr
+# -- Compiling module ttn_scale_cntr
+# -- Compiling module MF_stratixiii_pll
+# -- Compiling module cda_m_cntr
+# -- Compiling module cda_n_cntr
+# -- Compiling module cda_scale_cntr
+# -- Compiling module MF_cycloneiii_pll
+# -- Compiling module MF_cycloneiiigl_m_cntr
+# -- Compiling module MF_cycloneiiigl_n_cntr
+# -- Compiling module MF_cycloneiiigl_scale_cntr
+# -- Compiling module cycloneiiigl_post_divider
+# -- Compiling module MF_cycloneiiigl_pll
+# -- Compiling module altpll
+# -- Compiling module altlvds_rx
+# -- Compiling module stratix_lvds_rx
+# -- Compiling module stratixgx_dpa_lvds_rx
+# -- Compiling module stratixii_lvds_rx
+# -- Compiling module flexible_lvds_rx
+# -- Compiling module stratixiii_lvds_rx
+# -- Compiling module stratixiii_lvds_rx_channel
+# -- Compiling module stratixiii_lvds_rx_dpa
+# -- Compiling module altlvds_tx
+# -- Compiling module stratixv_local_clk_divider
+# -- Compiling module stratix_tx_outclk
+# -- Compiling module stratixii_tx_outclk
+# -- Compiling module flexible_lvds_tx
+# -- Compiling module dcfifo_dffpipe
+# -- Compiling module dcfifo_fefifo
+# -- Compiling module dcfifo_async
+# -- Compiling module dcfifo_sync
+# -- Compiling module dcfifo_low_latency
+# -- Compiling module dcfifo_mixed_widths
+# -- Compiling module dcfifo
+# -- Compiling module altera_syncram_derived
+# -- Compiling module altera_syncram_derived_forwarding_logic
+# -- Compiling module altaccumulate
+# -- Compiling module altmult_accum
+# -- Compiling module altmult_add
+# -- Compiling module altfp_mult
+# -- Compiling module altsqrt
+# -- Compiling module altclklock
+# -- Compiling module altddio_in
+# -- Compiling module altddio_out
+# -- Compiling module altddio_bidir
+# -- Compiling module altdpram
+# -- Compiling module altsyncram
+# -- Compiling module altsyncram_body
+# -- Compiling module alt3pram
+# -- Compiling module parallel_add
+# -- Compiling module scfifo
+# -- Compiling module altshift_taps
+# -- Compiling module a_graycounter
+# -- Compiling module altsquare
+# -- Compiling module altera_std_synchronizer
+# -- Compiling module altera_std_synchronizer_bundle
+# -- Compiling module alt_cal
+# -- Compiling module alt_cal_mm
+# -- Compiling module alt_cal_c3gxb
+# -- Compiling module alt_cal_sv
+# -- Compiling module alt_cal_av
+# -- Compiling module alt_aeq_s4
+# -- Compiling module alt_eyemon
+# -- Compiling module alt_dfe
+# -- Compiling module signal_gen
+# -- Compiling module jtag_tap_controller
+# -- Compiling module dummy_hub
+# -- Compiling module sld_virtual_jtag
+# -- Compiling module sld_signaltap
+# -- Compiling module altstratixii_oct
+# -- Compiling module altparallel_flash_loader
+# -- Compiling module altserial_flash_loader
+# -- Compiling module alt_fault_injection
+# -- Compiling module sld_virtual_jtag_basic
+# -- Compiling module altsource_probe
+# 
+# Top level modules:
+# 	lcell
+# 	altpll
+# 	altlvds_rx
+# 	altlvds_tx
+# 	dcfifo
+# 	altaccumulate
+# 	altmult_accum
+# 	altmult_add
+# 	altfp_mult
+# 	altsqrt
+# 	altclklock
+# 	altddio_bidir
+# 	altdpram
+# 	alt3pram
+# 	parallel_add
+# 	scfifo
+# 	altshift_taps
+# 	a_graycounter
+# 	altsquare
+# 	altera_std_synchronizer_bundle
+# 	alt_cal
+# 	alt_cal_mm
+# 	alt_cal_c3gxb
+# 	alt_cal_sv
+# 	alt_cal_av
+# 	alt_aeq_s4
+# 	alt_eyemon
+# 	alt_dfe
+# 	sld_virtual_jtag
+# 	sld_signaltap
+# 	altstratixii_oct
+# 	altparallel_flash_loader
+# 	altserial_flash_loader
+# 	alt_fault_injection
+# 	sld_virtual_jtag_basic
+# 	altsource_probe
+# End time: 19:39:43 on Aug 04,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 
+# vlib verilog_libs/altera_lnsim_ver
+# ** Warning: (vlib-34) Library already exists at "verilog_libs/altera_lnsim_ver".
+# Errors: 0, Warnings: 1
+# vmap altera_lnsim_ver ./verilog_libs/altera_lnsim_ver
+# QuestaSim-64 vmap 2021.1 Lib Mapping Utility 2021.01 Jan 19 2021
+# vmap altera_lnsim_ver ./verilog_libs/altera_lnsim_ver 
+# Modifying modelsim.ini
+# vlog -sv -work altera_lnsim_ver {e:/intelfpga/18.1/quartus/eda/sim_lib/altera_lnsim.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:43 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work altera_lnsim_ver e:/intelfpga/18.1/quartus/eda/sim_lib/altera_lnsim.sv 
+# -- Compiling package altera_lnsim_functions
+# -- Compiling package altera_generic_pll_functions
+# -- Compiling module generic_pll
+# -- Importing package altera_lnsim_functions
+# -- Importing package altera_generic_pll_functions
+# -- Compiling module generic_cdr
+# -- Compiling module common_28nm_ram_pulse_generator
+# -- Compiling module common_28nm_ram_register
+# -- Compiling module common_28nm_ram_block
+# -- Compiling module generic_m20k
+# -- Compiling module generic_m10k
+# -- Compiling module common_28nm_mlab_cell_pulse_generator
+# -- Compiling module common_28nm_mlab_latch
+# -- Compiling module common_28nm_mlab_cell_core
+# -- Compiling module common_porta_latches
+# -- Compiling module generic_28nm_hp_mlab_cell_impl
+# -- Compiling module common_porta_registers
+# -- Compiling module generic_28nm_lc_mlab_cell_impl
+# -- Compiling module common_28nm_lutram_register
+# -- Compiling module generic_14nm_mlab_cell_impl
+# -- Compiling module common_14nm_lutram_register
+# -- Compiling module generic_mux
+# -- Compiling module generic_device_pll
+# -- Compiling module altera_mult_add
+# -- Compiling module altera_mult_add_rtl
+# -- Compiling module ama_signed_extension_function
+# -- Compiling module ama_dynamic_signed_function
+# -- Compiling module ama_register_function
+# -- Compiling module ama_register_with_ext_function
+# -- Compiling module ama_data_split_reg_ext_function
+# -- Compiling module ama_coef_reg_ext_function
+# -- Compiling module ama_adder_function
+# -- Compiling module ama_multiplier_function
+# -- Compiling module ama_preadder_function
+# -- Compiling module ama_chainout_adder_accumulator_function
+# -- Compiling module ama_systolic_adder_function
+# -- Compiling module ama_scanchain
+# -- Compiling module ama_latency_function
+# -- Compiling module altera_pll_reconfig_tasks
+# -- Compiling module altera_syncram
+# -- Compiling module altera_syncram_forwarding_logic
+# -- Compiling module ALTERA_LNSIM_MEMORY_INITIALIZATION
+# -- Compiling module altera_stratixv_pll
+# -- Compiling module altera_arriav_pll
+# -- Compiling module altera_arriavgz_pll
+# -- Compiling module altera_cyclonev_pll
+# -- Compiling module altera_pll
+# -- Compiling module dps_extra_kick
+# -- Compiling module dprio_init
+# -- Compiling module dps_pulse_gen
+# -- Compiling module altera_iopll
+# -- Compiling module dps_pulse_gen_iopll
+# -- Compiling module twentynm_iopll_arlol
+# -- Compiling module fourteennm_altera_iopll
+# -- Compiling module dps_pulse_gen_fourteennm_iopll
+# -- Compiling package fourteennm_iopll_functions
+# -- Compiling module fourteennm_simple_iopll
+# -- Importing package fourteennm_iopll_functions
+# -- Compiling module fourteennm_sub_iopll
+# -- Compiling module twentynm_iopll_ip
+# -- Compiling module altera_iopll_rotation_lcells
+# -- Compiling module altera_pll_dps_lcell_comb
+# -- Compiling module iopll_bootstrap
+# 
+# Top level modules:
+# 	generic_cdr
+# 	generic_m20k
+# 	generic_m10k
+# 	common_porta_latches
+# 	generic_28nm_hp_mlab_cell_impl
+# 	generic_28nm_lc_mlab_cell_impl
+# 	generic_14nm_mlab_cell_impl
+# 	generic_mux
+# 	generic_device_pll
+# 	altera_mult_add
+# 	altera_pll_reconfig_tasks
+# 	altera_syncram
+# 	altera_pll
+# 	altera_iopll
+# 	fourteennm_altera_iopll
+# 	fourteennm_simple_iopll
+# End time: 19:39:44 on Aug 04,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 
+# vlib verilog_libs/fiftyfivenm_ver
+# ** Warning: (vlib-34) Library already exists at "verilog_libs/fiftyfivenm_ver".
+# Errors: 0, Warnings: 1
+# vmap fiftyfivenm_ver ./verilog_libs/fiftyfivenm_ver
+# QuestaSim-64 vmap 2021.1 Lib Mapping Utility 2021.01 Jan 19 2021
+# vmap fiftyfivenm_ver ./verilog_libs/fiftyfivenm_ver 
+# Modifying modelsim.ini
+# vlog -vlog01compat -work fiftyfivenm_ver {e:/intelfpga/18.1/quartus/eda/sim_lib/fiftyfivenm_atoms.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:44 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work fiftyfivenm_ver e:/intelfpga/18.1/quartus/eda/sim_lib/fiftyfivenm_atoms.v 
+# -- Compiling UDP FIFTYFIVENM_PRIM_DFFE
+# -- Compiling UDP FIFTYFIVENM_PRIM_DFFEAS
+# -- Compiling UDP FIFTYFIVENM_PRIM_DFFEAS_HIGH
+# -- Compiling module fiftyfivenm_dffe
+# -- Compiling module fiftyfivenm_mux21
+# -- Compiling module fiftyfivenm_mux41
+# -- Compiling module fiftyfivenm_and1
+# -- Compiling module fiftyfivenm_and16
+# -- Compiling module fiftyfivenm_bmux21
+# -- Compiling module fiftyfivenm_b17mux21
+# -- Compiling module fiftyfivenm_nmux21
+# -- Compiling module fiftyfivenm_b5mux21
+# -- Compiling module fiftyfivenm_latch
+# -- Compiling module fiftyfivenm_routing_wire
+# -- Compiling module fiftyfivenm_lcell_comb
+# -- Compiling module fiftyfivenm_ff
+# -- Compiling module fiftyfivenm_ram_pulse_generator
+# -- Compiling module fiftyfivenm_ram_register
+# -- Compiling module fiftyfivenm_ram_block
+# -- Compiling module fiftyfivenm_mac_data_reg
+# -- Compiling module fiftyfivenm_mac_sign_reg
+# -- Compiling module fiftyfivenm_mac_mult_internal
+# -- Compiling module fiftyfivenm_mac_mult
+# -- Compiling module fiftyfivenm_mac_out
+# -- Compiling module fiftyfivenm_pseudo_diff_out
+# -- Compiling module fiftyfivenm_io_pad
+# -- Compiling module fiftyfivenm_m_cntr
+# -- Compiling module fiftyfivenm_n_cntr
+# -- Compiling module fiftyfivenm_scale_cntr
+# -- Compiling module fiftyfivenm_pll_reg
+# -- Compiling module fiftyfivenm_pll
+# -- Compiling module fiftyfivenm_ena_reg
+# -- Compiling module fiftyfivenm_clkctrl
+# -- Compiling module fiftyfivenm_io_latch
+# -- Compiling module fiftyfivenm_phy_clkbuf
+# -- Compiling module fiftyfivenm_io_clock_divider
+# -- Compiling module fiftyfivenm_io_ibuf
+# -- Compiling module fiftyfivenm_io_obuf
+# -- Compiling module fiftyfivenm_ddio_out
+# -- Compiling module fiftyfivenm_ddio_oe
+# -- Compiling module fiftyfivenm_ddio_in
+# -- Compiling module fiftyfivenm_unvm
+# -- Compiling module fiftyfivenm_asmiblock
+# -- Compiling module fiftyfivenm_chipidblock
+# -- Compiling module fiftyfivenm_oscillator
+# -- Compiling module fiftyfivenm_controller
+# -- Compiling module fiftyfivenm_crcblock
+# -- Compiling module fiftyfivenm_rublock
+# -- Compiling module fiftyfivenm_jtag
+# -- Compiling module fiftyfivenm_adcblock
+# -- Compiling module fiftyfivenm_phase_detector
+# 
+# Top level modules:
+# 	fiftyfivenm_dffe
+# 	fiftyfivenm_mux21
+# 	fiftyfivenm_and1
+# 	fiftyfivenm_and16
+# 	fiftyfivenm_bmux21
+# 	fiftyfivenm_b17mux21
+# 	fiftyfivenm_nmux21
+# 	fiftyfivenm_b5mux21
+# 	fiftyfivenm_latch
+# 	fiftyfivenm_routing_wire
+# 	fiftyfivenm_lcell_comb
+# 	fiftyfivenm_ff
+# 	fiftyfivenm_ram_block
+# 	fiftyfivenm_mac_mult
+# 	fiftyfivenm_mac_out
+# 	fiftyfivenm_pseudo_diff_out
+# 	fiftyfivenm_io_pad
+# 	fiftyfivenm_pll_reg
+# 	fiftyfivenm_pll
+# 	fiftyfivenm_clkctrl
+# 	fiftyfivenm_io_latch
+# 	fiftyfivenm_phy_clkbuf
+# 	fiftyfivenm_io_clock_divider
+# 	fiftyfivenm_io_ibuf
+# 	fiftyfivenm_io_obuf
+# 	fiftyfivenm_ddio_out
+# 	fiftyfivenm_ddio_oe
+# 	fiftyfivenm_ddio_in
+# 	fiftyfivenm_unvm
+# 	fiftyfivenm_asmiblock
+# 	fiftyfivenm_chipidblock
+# 	fiftyfivenm_oscillator
+# 	fiftyfivenm_controller
+# 	fiftyfivenm_crcblock
+# 	fiftyfivenm_rublock
+# 	fiftyfivenm_jtag
+# 	fiftyfivenm_adcblock
+# 	fiftyfivenm_phase_detector
+# End time: 19:39:44 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work fiftyfivenm_ver {e:/intelfpga/18.1/quartus/eda/sim_lib/mentor/fiftyfivenm_atoms_ncrypt.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:45 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work fiftyfivenm_ver e:/intelfpga/18.1/quartus/eda/sim_lib/mentor/fiftyfivenm_atoms_ncrypt.v 
+# 
+# Top level modules:
+# End time: 19:39:47 on Aug 04,2025, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+# 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# QuestaSim-64 vmap 2021.1 Lib Mapping Utility 2021.01 Jan 19 2021
+# vmap work rtl_work 
+# Modifying modelsim.ini
+# 
+# vlib nios2_pre
+# ** Warning: (vlib-34) Library already exists at "nios2_pre".
+# Errors: 0, Warnings: 1
+# vmap nios2_pre nios2_pre
+# QuestaSim-64 vmap 2021.1 Lib Mapping Utility 2021.01 Jan 19 2021
+# vmap nios2_pre nios2_pre 
+# Modifying modelsim.ini
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/nios2_pre.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:47 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/nios2_pre.v 
+# -- Compiling module nios2_pre
+# 
+# Top level modules:
+# 	nios2_pre
+# End time: 19:39:47 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_reset_controller.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:48 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_reset_controller.v 
+# -- Compiling module altera_reset_controller
+# 
+# Top level modules:
+# 	altera_reset_controller
+# End time: 19:39:48 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_reset_synchronizer.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:48 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_reset_synchronizer.v 
+# -- Compiling module altera_reset_synchronizer
+# 
+# Top level modules:
+# 	altera_reset_synchronizer
+# End time: 19:39:48 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:48 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0.v 
+# -- Compiling module nios2_pre_mm_interconnect_0
+# 
+# Top level modules:
+# 	nios2_pre_mm_interconnect_0
+# End time: 19:39:48 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_avalon_st_adapter.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:48 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_avalon_st_adapter.v 
+# -- Compiling module nios2_pre_mm_interconnect_0_avalon_st_adapter
+# 
+# Top level modules:
+# 	nios2_pre_mm_interconnect_0_avalon_st_adapter
+# End time: 19:39:48 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_avalon_sc_fifo.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:48 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_avalon_sc_fifo.v 
+# -- Compiling module altera_avalon_sc_fifo
+# 
+# Top level modules:
+# 	altera_avalon_sc_fifo
+# End time: 19:39:48 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_SRAM.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:48 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_SRAM.v 
+# -- Compiling module nios2_pre_SRAM
+# 
+# Top level modules:
+# 	nios2_pre_SRAM
+# End time: 19:39:48 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:48 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs.v 
+# -- Compiling module nios2_pre_NIOS_LEDs
+# 
+# Top level modules:
+# 	nios2_pre_NIOS_LEDs
+# End time: 19:39:48 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:48 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu.v 
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_register_bank_a_module
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_register_bank_b_module
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_oci_debug
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_oci_break
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_oci_xbrk
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_oci_dbrk
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_oci_itrace
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_oci_td_mode
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_oci_dtrace
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_oci_compute_input_tm_cnt
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_oci_fifo_wrptr_inc
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_oci_fifo_cnt_inc
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_oci_fifo
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_oci_pib
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_oci_im
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_performance_monitors
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_avalon_reg
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_ociram_sp_ram_module
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_ocimem
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_nios2_oci
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu
+# 
+# Top level modules:
+# 	nios2_pre_NIOS_LEDs_cpu_nios2_performance_monitors
+# 	nios2_pre_NIOS_LEDs_cpu
+# End time: 19:39:49 on Aug 04,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_sysclk.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:49 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_sysclk.v 
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_debug_slave_sysclk
+# 
+# Top level modules:
+# 	nios2_pre_NIOS_LEDs_cpu_debug_slave_sysclk
+# End time: 19:39:49 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_tck.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:49 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_tck.v 
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_debug_slave_tck
+# 
+# Top level modules:
+# 	nios2_pre_NIOS_LEDs_cpu_debug_slave_tck
+# End time: 19:39:49 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_wrapper.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:49 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_debug_slave_wrapper.v 
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_debug_slave_wrapper
+# 
+# Top level modules:
+# 	nios2_pre_NIOS_LEDs_cpu_debug_slave_wrapper
+# End time: 19:39:49 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_test_bench.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:49 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_NIOS_LEDs_cpu_test_bench.v 
+# -- Compiling module nios2_pre_NIOS_LEDs_cpu_test_bench
+# 
+# Top level modules:
+# 	nios2_pre_NIOS_LEDs_cpu_test_bench
+# End time: 19:39:49 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/data_flow_controller.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:49 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/data_flow_controller.v 
+# -- Compiling module data_flow_controller
+# 
+# Top level modules:
+# 	data_flow_controller
+# End time: 19:39:49 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/load_fifo_machine.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:49 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/load_fifo_machine.v 
+# -- Compiling module load_fifo_machine
+# 
+# Top level modules:
+# 	load_fifo_machine
+# End time: 19:39:49 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/synch_fifo.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:49 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/synch_fifo.v 
+# -- Compiling module synch_fifo
+# 
+# Top level modules:
+# 	synch_fifo
+# End time: 19:39:49 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/transmit_data_machine.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:49 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/transmit_data_machine.v 
+# -- Compiling module transmit_data_machine
+# 
+# Top level modules:
+# 	transmit_data_machine
+# End time: 19:39:49 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_DEBUG.v}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:50 on Aug 04,2025
+# vlog -reportprogress 300 -vlog01compat -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_DEBUG.v 
+# -- Compiling module nios2_pre_DEBUG_sim_scfifo_w
+# -- Compiling module nios2_pre_DEBUG_scfifo_w
+# -- Compiling module nios2_pre_DEBUG_sim_scfifo_r
+# -- Compiling module nios2_pre_DEBUG_scfifo_r
+# -- Compiling module nios2_pre_DEBUG
+# 
+# Top level modules:
+# 	nios2_pre_DEBUG
+# End time: 19:39:50 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_irq_mapper.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:50 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_irq_mapper.sv 
+# -- Compiling module nios2_pre_irq_mapper
+# 
+# Top level modules:
+# 	nios2_pre_irq_mapper
+# End time: 19:39:50 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:50 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv 
+# -- Compiling module nios2_pre_mm_interconnect_0_avalon_st_adapter_error_adapter_0
+# 
+# Top level modules:
+# 	nios2_pre_mm_interconnect_0_avalon_st_adapter_error_adapter_0
+# End time: 19:39:50 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_mux_001.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:50 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_mux_001.sv 
+# -- Compiling module nios2_pre_mm_interconnect_0_rsp_mux_001
+# 
+# Top level modules:
+# 	nios2_pre_mm_interconnect_0_rsp_mux_001
+# End time: 19:39:50 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_arbitrator.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:50 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_arbitrator.sv 
+# -- Compiling module altera_merlin_arbitrator
+# -- Compiling module altera_merlin_arb_adder
+# 
+# Top level modules:
+# 	altera_merlin_arbitrator
+# End time: 19:39:50 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_mux.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:50 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_mux.sv 
+# -- Compiling module nios2_pre_mm_interconnect_0_rsp_mux
+# 
+# Top level modules:
+# 	nios2_pre_mm_interconnect_0_rsp_mux
+# End time: 19:39:50 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_demux.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:50 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_rsp_demux.sv 
+# -- Compiling module nios2_pre_mm_interconnect_0_rsp_demux
+# 
+# Top level modules:
+# 	nios2_pre_mm_interconnect_0_rsp_demux
+# End time: 19:39:50 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_mux_002.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:50 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_mux_002.sv 
+# -- Compiling module nios2_pre_mm_interconnect_0_cmd_mux_002
+# 
+# Top level modules:
+# 	nios2_pre_mm_interconnect_0_cmd_mux_002
+# End time: 19:39:50 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_mux.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:50 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_mux.sv 
+# -- Compiling module nios2_pre_mm_interconnect_0_cmd_mux
+# 
+# Top level modules:
+# 	nios2_pre_mm_interconnect_0_cmd_mux
+# End time: 19:39:50 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_demux_001.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:50 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_demux_001.sv 
+# -- Compiling module nios2_pre_mm_interconnect_0_cmd_demux_001
+# 
+# Top level modules:
+# 	nios2_pre_mm_interconnect_0_cmd_demux_001
+# End time: 19:39:51 on Aug 04,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_demux.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:51 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_cmd_demux.sv 
+# -- Compiling module nios2_pre_mm_interconnect_0_cmd_demux
+# 
+# Top level modules:
+# 	nios2_pre_mm_interconnect_0_cmd_demux
+# End time: 19:39:51 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_004.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:51 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_004.sv 
+# -- Compiling module nios2_pre_mm_interconnect_0_router_004_default_decode
+# -- Compiling module nios2_pre_mm_interconnect_0_router_004
+# 
+# Top level modules:
+# 	nios2_pre_mm_interconnect_0_router_004
+# End time: 19:39:51 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_002.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:51 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_002.sv 
+# -- Compiling module nios2_pre_mm_interconnect_0_router_002_default_decode
+# -- Compiling module nios2_pre_mm_interconnect_0_router_002
+# 
+# Top level modules:
+# 	nios2_pre_mm_interconnect_0_router_002
+# End time: 19:39:51 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_001.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:51 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router_001.sv 
+# -- Compiling module nios2_pre_mm_interconnect_0_router_001_default_decode
+# -- Compiling module nios2_pre_mm_interconnect_0_router_001
+# 
+# Top level modules:
+# 	nios2_pre_mm_interconnect_0_router_001
+# End time: 19:39:51 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:51 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/nios2_pre_mm_interconnect_0_router.sv 
+# -- Compiling module nios2_pre_mm_interconnect_0_router_default_decode
+# -- Compiling module nios2_pre_mm_interconnect_0_router
+# 
+# Top level modules:
+# 	nios2_pre_mm_interconnect_0_router
+# End time: 19:39:52 on Aug 04,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_agent.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:52 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_agent.sv 
+# -- Compiling module altera_merlin_slave_agent
+# ** Warning: C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_agent.sv(488): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+# ** Warning: C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_agent.sv(489): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+# ** Warning: C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_agent.sv(490): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+# ** Warning: C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_agent.sv(491): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+# 
+# Top level modules:
+# 	altera_merlin_slave_agent
+# End time: 19:39:52 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 4
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_burst_uncompressor.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:52 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_burst_uncompressor.sv 
+# -- Compiling module altera_merlin_burst_uncompressor
+# 
+# Top level modules:
+# 	altera_merlin_burst_uncompressor
+# End time: 19:39:52 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_master_agent.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:52 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_master_agent.sv 
+# -- Compiling module altera_merlin_master_agent
+# 
+# Top level modules:
+# 	altera_merlin_master_agent
+# End time: 19:39:52 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_translator.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:52 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_slave_translator.sv 
+# -- Compiling module altera_merlin_slave_translator
+# 
+# Top level modules:
+# 	altera_merlin_slave_translator
+# End time: 19:39:52 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work nios2_pre +incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules {C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_master_translator.sv}
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:39:52 on Aug 04,2025
+# vlog -reportprogress 300 -sv -work nios2_pre "+incdir+C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules" C:/Users/mahmo/Desktop/FPGA_Task/nios2_pre/nios2_pre/synthesis/submodules/altera_merlin_master_translator.sv 
+# -- Compiling module altera_merlin_master_translator
+# 
+# Top level modules:
+# 	altera_merlin_master_translator
+# End time: 19:39:52 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+do tb_data_flow_controller.tcl
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:40:06 on Aug 04,2025
+# vlog -reportprogress 300 ../../data_flow_controller.v ../../load_fifo_machine.v ../../synch_fifo.v ../../transmit_data_machine.v 
+# -- Compiling module data_flow_controller
+# -- Compiling module load_fifo_machine
+# -- Compiling module synch_fifo
+# -- Compiling module transmit_data_machine
+# 
+# Top level modules:
+# 	data_flow_controller
+# End time: 19:40:06 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:40:06 on Aug 04,2025
+# vlog -reportprogress 300 tb_data_flow_controller.v 
+# -- Compiling module tb_data_flow_controller
+# 
+# Top level modules:
+# 	tb_data_flow_controller
+# End time: 19:40:06 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_data_flow_controller 
+# Start time: 19:40:07 on Aug 04,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-143) Recognized 1 FSM in module "load_fifo_machine(fast)".
+# Loading work.tb_data_flow_controller(fast)
+# Loading work.data_flow_controller(fast)
+# Loading work.load_fifo_machine(fast)
+# Loading work.synch_fifo(fast)
+# Loading work.transmit_data_machine(fast)
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/IDLE'.
+# Executing ONERROR command at macro ./wave.do line 17
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/LOAD_FIFO'.
+# Executing ONERROR command at macro ./wave.do line 18
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/TRANSMIT_DATA'.
+# Executing ONERROR command at macro ./wave.do line 19
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/data_len'.
+# Executing ONERROR command at macro ./wave.do line 29
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/st_transmit'.
+# Executing ONERROR command at macro ./wave.do line 31
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/start_ld_fifo'.
+# Executing ONERROR command at macro ./wave.do line 34
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/load_fifo_done_ack'.
+# Executing ONERROR command at macro ./wave.do line 36
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/current_state'.
+# Executing ONERROR command at macro ./wave.do line 48
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/next_state'.
+# Executing ONERROR command at macro ./wave.do line 49
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/i_clk'.
+# Executing ONERROR command at macro ./wave.do line 50
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/i_rst_n'.
+# Executing ONERROR command at macro ./wave.do line 51
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/DATA_LENGHTH_COUNTER'.
+# Executing ONERROR command at macro ./wave.do line 101
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/i_Data_len'.
+# Executing ONERROR command at macro ./wave.do line 108
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/o_tranmit_done'.
+# Executing ONERROR command at macro ./wave.do line 112
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/Data_len_counter'.
+# Executing ONERROR command at macro ./wave.do line 115
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/trigger_data_len_counter'.
+# Executing ONERROR command at macro ./wave.do line 117
+add wave -position 11  sim:/tb_data_flow_controller/DUT/stop_transmit
+run
+restart
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading work.tb_data_flow_controller(fast)
+# Loading work.data_flow_controller(fast)
+# Loading work.load_fifo_machine(fast)
+# Loading work.synch_fifo(fast)
+# Loading work.transmit_data_machine(fast)
+run 5000
+do tb_data_flow_controller.tcl
+# End time: 19:42:36 on Aug 04,2025, Elapsed time: 0:02:29
+# Errors: 0, Warnings: 0
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:42:36 on Aug 04,2025
+# vlog -reportprogress 300 ../../data_flow_controller.v ../../load_fifo_machine.v ../../synch_fifo.v ../../transmit_data_machine.v 
+# -- Compiling module data_flow_controller
+# -- Compiling module load_fifo_machine
+# -- Compiling module synch_fifo
+# -- Compiling module transmit_data_machine
+# 
+# Top level modules:
+# 	data_flow_controller
+# End time: 19:42:36 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:42:36 on Aug 04,2025
+# vlog -reportprogress 300 tb_data_flow_controller.v 
+# -- Compiling module tb_data_flow_controller
+# 
+# Top level modules:
+# 	tb_data_flow_controller
+# End time: 19:42:36 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_data_flow_controller 
+# Start time: 19:42:36 on Aug 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading work.tb_data_flow_controller(fast)
+# Loading work.data_flow_controller(fast)
+# Loading work.load_fifo_machine(fast)
+# Loading work.synch_fifo(fast)
+# Loading work.transmit_data_machine(fast)
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/IDLE'.
+# Executing ONERROR command at macro ./wave.do line 17
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/LOAD_FIFO'.
+# Executing ONERROR command at macro ./wave.do line 18
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/TRANSMIT_DATA'.
+# Executing ONERROR command at macro ./wave.do line 19
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/data_len'.
+# Executing ONERROR command at macro ./wave.do line 29
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/st_transmit'.
+# Executing ONERROR command at macro ./wave.do line 31
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/start_ld_fifo'.
+# Executing ONERROR command at macro ./wave.do line 35
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/load_fifo_done_ack'.
+# Executing ONERROR command at macro ./wave.do line 37
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/current_state'.
+# Executing ONERROR command at macro ./wave.do line 49
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/next_state'.
+# Executing ONERROR command at macro ./wave.do line 50
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/i_clk'.
+# Executing ONERROR command at macro ./wave.do line 51
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/i_rst_n'.
+# Executing ONERROR command at macro ./wave.do line 52
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/DATA_LENGHTH_COUNTER'.
+# Executing ONERROR command at macro ./wave.do line 102
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/i_Data_len'.
+# Executing ONERROR command at macro ./wave.do line 109
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/o_tranmit_done'.
+# Executing ONERROR command at macro ./wave.do line 113
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/Data_len_counter'.
+# Executing ONERROR command at macro ./wave.do line 116
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/trigger_data_len_counter'.
+# Executing ONERROR command at macro ./wave.do line 118
+run 5000
+run 5000
+run 5000
+run 5000
+do tb_data_flow_controller.tcl
+# End time: 19:44:43 on Aug 04,2025, Elapsed time: 0:02:07
+# Errors: 0, Warnings: 0
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:44:43 on Aug 04,2025
+# vlog -reportprogress 300 ../../data_flow_controller.v ../../load_fifo_machine.v ../../synch_fifo.v ../../transmit_data_machine.v 
+# -- Compiling module data_flow_controller
+# -- Compiling module load_fifo_machine
+# -- Compiling module synch_fifo
+# -- Compiling module transmit_data_machine
+# 
+# Top level modules:
+# 	data_flow_controller
+# End time: 19:44:43 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:44:43 on Aug 04,2025
+# vlog -reportprogress 300 tb_data_flow_controller.v 
+# -- Compiling module tb_data_flow_controller
+# 
+# Top level modules:
+# 	tb_data_flow_controller
+# End time: 19:44:43 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_data_flow_controller 
+# Start time: 19:44:44 on Aug 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading work.tb_data_flow_controller(fast)
+# Loading work.data_flow_controller(fast)
+# Loading work.load_fifo_machine(fast)
+# Loading work.synch_fifo(fast)
+# Loading work.transmit_data_machine(fast)
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/IDLE'.
+# Executing ONERROR command at macro ./wave.do line 17
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/LOAD_FIFO'.
+# Executing ONERROR command at macro ./wave.do line 18
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/TRANSMIT_DATA'.
+# Executing ONERROR command at macro ./wave.do line 19
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/data_len'.
+# Executing ONERROR command at macro ./wave.do line 29
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/st_transmit'.
+# Executing ONERROR command at macro ./wave.do line 31
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/start_ld_fifo'.
+# Executing ONERROR command at macro ./wave.do line 35
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/load_fifo_done_ack'.
+# Executing ONERROR command at macro ./wave.do line 37
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/current_state'.
+# Executing ONERROR command at macro ./wave.do line 49
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/next_state'.
+# Executing ONERROR command at macro ./wave.do line 50
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/i_clk'.
+# Executing ONERROR command at macro ./wave.do line 51
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/i_rst_n'.
+# Executing ONERROR command at macro ./wave.do line 52
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/DATA_LENGHTH_COUNTER'.
+# Executing ONERROR command at macro ./wave.do line 102
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/i_Data_len'.
+# Executing ONERROR command at macro ./wave.do line 109
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/o_tranmit_done'.
+# Executing ONERROR command at macro ./wave.do line 113
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/Data_len_counter'.
+# Executing ONERROR command at macro ./wave.do line 116
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/trigger_data_len_counter'.
+# Executing ONERROR command at macro ./wave.do line 118
+run 20000
+do tb_data_flow_controller.tcl
+# End time: 19:51:23 on Aug 04,2025, Elapsed time: 0:06:39
+# Errors: 0, Warnings: 0
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:51:23 on Aug 04,2025
+# vlog -reportprogress 300 ../../data_flow_controller.v ../../load_fifo_machine.v ../../synch_fifo.v ../../transmit_data_machine.v 
+# -- Compiling module data_flow_controller
+# -- Compiling module load_fifo_machine
+# -- Compiling module synch_fifo
+# -- Compiling module transmit_data_machine
+# 
+# Top level modules:
+# 	data_flow_controller
+# End time: 19:51:23 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:51:23 on Aug 04,2025
+# vlog -reportprogress 300 tb_data_flow_controller.v 
+# -- Compiling module tb_data_flow_controller
+# 
+# Top level modules:
+# 	tb_data_flow_controller
+# End time: 19:51:23 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_data_flow_controller 
+# Start time: 19:51:23 on Aug 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Error: ../../data_flow_controller.v(142): Register is illegal in left-hand side of continuous assignment
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=0.
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./tb_data_flow_controller.tcl PAUSED at line 15
+run 5000
+# No Design Loaded!
+do tb_data_flow_controller.tcl
+# End time: 19:52:06 on Aug 04,2025, Elapsed time: 0:00:43
+# Errors: 1, Warnings: 0
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:52:06 on Aug 04,2025
+# vlog -reportprogress 300 ../../data_flow_controller.v ../../load_fifo_machine.v ../../synch_fifo.v ../../transmit_data_machine.v 
+# -- Compiling module data_flow_controller
+# -- Compiling module load_fifo_machine
+# -- Compiling module synch_fifo
+# -- Compiling module transmit_data_machine
+# 
+# Top level modules:
+# 	data_flow_controller
+# End time: 19:52:06 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:52:06 on Aug 04,2025
+# vlog -reportprogress 300 tb_data_flow_controller.v 
+# -- Compiling module tb_data_flow_controller
+# 
+# Top level modules:
+# 	tb_data_flow_controller
+# End time: 19:52:06 on Aug 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_data_flow_controller 
+# Start time: 19:52:07 on Aug 04,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-143) Recognized 1 FSM in module "load_fifo_machine(fast)".
+# Loading work.tb_data_flow_controller(fast)
+# Loading work.data_flow_controller(fast)
+# Loading work.load_fifo_machine(fast)
+# Loading work.synch_fifo(fast)
+# Loading work.transmit_data_machine(fast)
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/IDLE'.
+# Executing ONERROR command at macro ./wave.do line 17
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/LOAD_FIFO'.
+# Executing ONERROR command at macro ./wave.do line 18
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/TRANSMIT_DATA'.
+# Executing ONERROR command at macro ./wave.do line 19
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/data_len'.
+# Executing ONERROR command at macro ./wave.do line 29
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/st_transmit'.
+# Executing ONERROR command at macro ./wave.do line 31
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/start_ld_fifo'.
+# Executing ONERROR command at macro ./wave.do line 35
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/load_fifo_done_ack'.
+# Executing ONERROR command at macro ./wave.do line 37
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/current_state'.
+# Executing ONERROR command at macro ./wave.do line 49
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/next_state'.
+# Executing ONERROR command at macro ./wave.do line 50
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/i_clk'.
+# Executing ONERROR command at macro ./wave.do line 51
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/i_rst_n'.
+# Executing ONERROR command at macro ./wave.do line 52
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/DATA_LENGHTH_COUNTER'.
+# Executing ONERROR command at macro ./wave.do line 102
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/i_Data_len'.
+# Executing ONERROR command at macro ./wave.do line 109
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/o_tranmit_done'.
+# Executing ONERROR command at macro ./wave.do line 113
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/Data_len_counter'.
+# Executing ONERROR command at macro ./wave.do line 116
+# ** UI-Msg: (vish-4014) No objects found matching '/tb_data_flow_controller/DUT/I01transmit_data_machine/trigger_data_len_counter'.
+# Executing ONERROR command at macro ./wave.do line 118
+run 40000
+# End time: 21:07:43 on Aug 04,2025, Elapsed time: 1:15:36
+# Errors: 0, Warnings: 0
